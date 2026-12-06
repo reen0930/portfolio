@@ -107,19 +107,19 @@ h2{font-family:var(--head);font-weight:900;font-size:clamp(30px,4.4vw,44px)}
 .btn.primary:hover{filter:brightness(1.08)}
 
 /* services */
-.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
-.svc div{background:var(--bg);padding:28px 26px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc div{border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--bg2);padding:26px 26px 28px}
 .svc b{display:block;font-family:var(--en);font-size:11px;letter-spacing:.14em;color:var(--accent)}
 .svc h3{font-family:var(--head);font-size:20px;font-weight:900;margin:6px 0 10px}
 .svc p{font-size:14px;color:var(--sub)}
-.terms{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px}
-.terms div{border-top:2px solid var(--accent);padding-top:14px}
+.terms{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
+.terms div{border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--bg2);padding:20px 24px 22px}
 .terms dt{font-size:13px;color:var(--sub)}
-.terms dd{font-weight:700}
+.terms dd{font-weight:700;margin-top:6px;line-height:1.7}
 
 /* flow */
 .flow{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:f}
-.flow li{border:1px solid var(--line);background:var(--bg2);padding:24px 22px;position:relative}
+.flow li{border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--bg2);padding:24px 22px;position:relative}
 .flow li::before{counter-increment:f;content:"0" counter(f);font-family:var(--en);font-weight:700;font-size:32px;color:var(--accent);display:block;line-height:1;margin-bottom:12px}
 .flow h3{font-size:18px;font-weight:700;margin-bottom:6px}
 .flow p{font-size:14px;color:var(--sub)}
@@ -252,7 +252,7 @@ footer{padding:80px 0 40px;font-family:var(--en);font-size:12px;color:var(--sub)
         <p class="num">04<span>ホームページ</span></p>
         <h3>税理士事務所「みどり会計事務所」のホームページ</h3>
         <dl><div><dt>依頼</dt><dd>個人事業主や小さな会社の方に「相談しやすそう」と思ってもらえる、落ち着いた事務所サイトを作りたい</dd></div><div><dt>担当</dt><dd>構成・コピー・デザイン・イラスト（SVG）・コーディング</dd></div><div><dt>ツール</dt><dd>HTML／CSS／JavaScript／SVG／Playwright</dd></div><div><dt>期間</dt><dd>約5日</dd></div></dl>
-        <ul class="points"><li>スマホでは画面下に「電話する」「無料相談を予約」を常に表示。入力のじゃまにならないよう、お問い合わせ欄では自動で隠れる</li><li>料金表は帳簿の罫線をモチーフにし、7項目すべて税込で表示。年額の計算例（記帳代行＋確定申告＝187,000円）も添えて、総額をイメージしやすく</li><li>事務所の雰囲気が伝わるよう写真を7点配置（CC0素材・長辺1024pxに最適化して合計約440KB）。アイコン5点と簡易地図はSVGで作成</li></ul>
+        <ul class="points"><li>スマホでは画面下に「電話する」「無料相談を予約」を常に表示。入力のじゃまにならないよう、お問い合わせ欄では自動で隠れる</li><li>料金表は帳簿の罫線をモチーフにし、7項目すべて税込で表示。年額の計算例（記帳代行＋確定申告＝187,000円）も添えて、総額をイメージしやすく</li><li>事務所の雰囲気が伝わるよう写真を7点配置（CC0素材・長辺1024px以下に最適化して合計約410KB）。アイコン5点と簡易地図はSVGで作成</li></ul>
         <div class="links"><a class="btn primary" href="works/web-hp/index.html" target="_blank" rel="noopener">サイトを開く</a><a class="btn" href="works/web-hp/mobile.jpg" target="_blank" rel="noopener">スマホ画面を見る</a></div>
       </div>
     </article>
@@ -323,7 +323,7 @@ footer{padding:80px 0 40px;font-family:var(--en);font-size:12px;color:var(--sub)
       </div>
       <dl class="terms">
         <div><dt>修正</dt><dd>2回まで無料</dd></div>
-        <div><dt>納品形式</dt><dd>動画はMP4、サイトはHTML一式、画像はPNG/JPG、資料はPPTX/PDF、データはExcel/CSV</dd></div>
+        <div><dt>納品形式</dt><dd>動画：MP4　サイト：HTML一式<br>画像：PNG・JPG　資料：PPTX・PDF<br>データ：Excel・CSV</dd></div>
         <div><dt>見積もり</dt><dd>作業の前に金額をお伝えします</dd></div>
       </dl>
     </section>
