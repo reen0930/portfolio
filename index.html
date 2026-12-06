@@ -125,9 +125,13 @@ h2{font-family:var(--head);font-weight:900;font-size:clamp(30px,4.4vw,44px)}
 .flow p{font-size:14px;color:var(--sub)}
 
 /* contact */
-.contact{border:1px solid var(--line);background:var(--bg2);padding:40px;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
-.contact dt{font-size:13px;color:var(--sub)}
-.contact dd{font-weight:700;margin-top:4px}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.contact>div{border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--bg2);padding:26px 26px 28px}
+.contact dt{display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
+.contact dt b{font-family:var(--en);font-size:11px;letter-spacing:.16em;color:var(--accent)}
+.contact dd{margin-top:14px}
+.contact dd strong{display:block;font-family:var(--head);font-weight:900;font-size:24px;line-height:1.45;color:var(--text)}
+.contact dd span{display:block;margin-top:10px;font-size:14px;line-height:1.75;color:var(--sub)}
 footer{padding:80px 0 40px;font-family:var(--en);font-size:12px;color:var(--sub);letter-spacing:.1em}
 
 @media (max-width:860px){
@@ -138,7 +142,7 @@ footer{padding:80px 0 40px;font-family:var(--en);font-size:12px;color:var(--sub)
   .work:nth-of-type(even) .media{order:0}
   .media.vertical{max-width:300px}
   .svc,.terms,.flow,.contact{grid-template-columns:1fr}
-  .contact{padding:28px 22px}
+  .contact dd strong{font-size:21px}
   section{padding-top:72px}
 }
 .pposter{display:none}
@@ -212,14 +216,14 @@ footer{padding:80px 0 40px;font-family:var(--en);font-size:12px;color:var(--sub)
     <article class="work" id="v2-kaji">
       <div class="media vertical">
         <video controls playsinline preload="none" poster="works/v2-kaji/poster.jpg" src="works/v2-kaji/video.mp4"
-          aria-label="家事代行「ととのえ家事」のサービス紹介ショート（20秒）"></video>
+          aria-label="家事代行「ととのえ家事」のサービス紹介ショート（27秒）"></video>
         <img class="pposter" src="works/v2-kaji/poster.jpg" alt="" aria-hidden="true">
-        <ol class="markers"><li><button type="button" data-t="0:07"><span>0:07</span>料金をカウントアップで表示</button></li><li><button type="button" data-t="0:12"><span>0:12</span>利用の流れ3ステップ</button></li><li><button type="button" data-t="0:17"><span>0:17</span>店名と初回お試しプラン</button></li></ol>
+        <ol class="markers"><li><button type="button" data-t="0:07"><span>0:07</span>料金をカウントアップで表示</button></li><li><button type="button" data-t="0:17"><span>0:17</span>利用の流れ3ステップ</button></li><li><button type="button" data-t="0:22"><span>0:22</span>店名と初回お試しプラン</button></li></ol>
       </div>
       <div class="body">
-        <p class="num">02<span>縦型ショート動画（モーショングラフィックス）・20秒</span></p>
+        <p class="num">02<span>縦型ショート動画（モーショングラフィックス）・27秒</span></p>
         <h3>家事代行「ととのえ家事」のサービス紹介ショート</h3>
-        <dl><div><dt>依頼</dt><dd>サービス内容と料金、申し込みの流れが20秒で伝わるSNS用の紹介動画がほしい</dd></div><div><dt>担当</dt><dd>構成・コピー・イラスト・モーショングラフィックス・BGM/効果音制作・編集</dd></div><div><dt>ツール</dt><dd>Python（Pillow／NumPy）／FFmpeg</dd></div><div><dt>期間</dt><dd>約3日</dd></div></dl>
+        <dl><div><dt>依頼</dt><dd>サービス内容と料金、申し込みの流れが30秒以内で伝わるSNS用の紹介動画がほしい</dd></div><div><dt>担当</dt><dd>構成・コピー・イラスト・モーショングラフィックス・BGM/効果音制作・編集</dd></div><div><dt>ツール</dt><dd>Python（Pillow／NumPy）／FFmpeg</dd></div><div><dt>期間</dt><dd>約3日</dd></div></dl>
         <ul class="points"><li>ベージュ×テラコッタの配色で、家・洗濯物・鍋などのフラットイラストをすべてコードで描画</li><li>料金（税込）をカウントアップで見せ、スポット8,800円／隔週7,700円／毎週7,150円を棒グラフで比較</li><li>特典や比較の条件（はじめての方1世帯1回かぎり／各プラン2時間・スポットとの比較 など）を数字のすぐ下に表示し、景品表示法に配慮</li></ul>
         <div class="links"></div>
       </div>
@@ -248,7 +252,7 @@ footer{padding:80px 0 40px;font-family:var(--en);font-size:12px;color:var(--sub)
         <p class="num">04<span>ホームページ</span></p>
         <h3>税理士事務所「みどり会計事務所」のホームページ</h3>
         <dl><div><dt>依頼</dt><dd>個人事業主や小さな会社の方に「相談しやすそう」と思ってもらえる、落ち着いた事務所サイトを作りたい</dd></div><div><dt>担当</dt><dd>構成・コピー・デザイン・イラスト（SVG）・コーディング</dd></div><div><dt>ツール</dt><dd>HTML／CSS／JavaScript／SVG／Playwright</dd></div><div><dt>期間</dt><dd>約5日</dd></div></dl>
-        <ul class="points"><li>スマホでは画面下に「電話する」「無料相談を予約」を常に表示。入力のじゃまにならないよう、お問い合わせ欄では自動で隠れる</li><li>料金表は帳簿の罫線をモチーフにし、7項目すべて税込で表示。年額の計算例（記帳代行＋確定申告＝187,000円）も添えて、総額をイメージしやすく</li><li>写真を使わず、机・帳簿・観葉植物の線画とアイコン5点、簡易地図をすべてSVGで作成（画像ファイル0枚）</li></ul>
+        <ul class="points"><li>スマホでは画面下に「電話する」「無料相談を予約」を常に表示。入力のじゃまにならないよう、お問い合わせ欄では自動で隠れる</li><li>料金表は帳簿の罫線をモチーフにし、7項目すべて税込で表示。年額の計算例（記帳代行＋確定申告＝187,000円）も添えて、総額をイメージしやすく</li><li>事務所の雰囲気が伝わるよう写真を7点配置（CC0素材・長辺1024pxに最適化して合計約440KB）。アイコン5点と簡易地図はSVGで作成</li></ul>
         <div class="links"><a class="btn primary" href="works/web-hp/index.html" target="_blank" rel="noopener">サイトを開く</a><a class="btn" href="works/web-hp/mobile.jpg" target="_blank" rel="noopener">スマホ画面を見る</a></div>
       </div>
     </article>
@@ -339,9 +343,9 @@ footer{padding:80px 0 40px;font-family:var(--en);font-size:12px;color:var(--sub)
       <div class="sec-head"><span class="en">CONTACT</span><h2>ご連絡</h2></div>
       <p class="sec-desc">ご依頼・ご相談は、各サービスのメッセージからお気軽にどうぞ。</p>
       <dl class="contact">
-        <div><dt>窓口</dt><dd>クラウドワークス・ランサーズのメッセージから</dd></div>
-        <div><dt>返信</dt><dd>24時間以内が目安です</dd></div>
-        <div><dt>掲載</dt><dd>ご依頼の制作物を無断で掲載することはありません</dd></div>
+        <div><dt><b>01</b>窓口</dt><dd><strong>クラウドワークス<br>ランサーズ</strong><span>各サービスのメッセージ機能からどうぞ。</span></dd></div>
+        <div><dt><b>02</b>返信</dt><dd><strong>24時間以内が目安</strong><span>ご相談だけでもかまいません。内容を確認してお返事します。</span></dd></div>
+        <div><dt><b>03</b>掲載</dt><dd><strong>無断で掲載しません</strong><span>ご依頼の制作物を実績として載せるのは、許可をいただいた場合のみです。</span></dd></div>
       </dl>
     </section>
   </div>

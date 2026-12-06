@@ -78,12 +78,21 @@ p{margin:0}
 .fact-label{font-size:12.5px;color:var(--ink-soft);line-height:1.6}
 .hero-actions{display:flex;flex-wrap:wrap;gap:14px}
 .hero-note{margin-top:10px;font-size:12.5px;color:var(--ink-soft)}
-.hero-art{margin:0}
-.line-art{width:100%;height:auto}
+/* hero photo */
+.hero-photo{margin:0;position:relative;align-self:stretch;min-height:520px}
+.hero-photo::before{content:"";position:absolute;inset:22px -22px -22px 22px;border:1px solid var(--brass);opacity:.7;z-index:-1}
+.hero-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% 50%;border-radius:2px;box-shadow:0 24px 48px -30px rgba(22,48,42,.55)}
+.hero-photo::after{content:"";position:absolute;inset:0;border-radius:2px;background:linear-gradient(180deg,rgba(22,48,42,0) 48%,rgba(22,48,42,.78) 100%);pointer-events:none}
+.hero-photo-cap{position:absolute;left:28px;right:28px;bottom:26px;z-index:1;color:#fff;font-family:var(--serif);font-size:17px;line-height:1.8;letter-spacing:.06em;text-shadow:0 1px 8px rgba(0,0,0,.35)}
+.cap-en{display:block;font-family:var(--latin);font-style:italic;font-size:15px;letter-spacing:.16em;color:#e8d3ad;margin-bottom:4px}
 @media (max-width:860px){
-  .hero{padding:40px 0 48px}
+  .hero{padding:24px 0 48px}
   .hero-grid{grid-template-columns:1fr;gap:20px}
-  .hero-art{order:-1;max-width:190px;margin:0 auto -14px}
+  .hero-photo{order:-1;min-height:0;aspect-ratio:16/10;margin:0 0 6px}
+  .hero-photo::before{display:none}
+  .hero-photo::after{background:linear-gradient(180deg,rgba(22,48,42,0) 20%,rgba(22,48,42,.82) 100%)}
+  .hero-photo-cap{left:18px;right:18px;bottom:14px;font-size:14px;line-height:1.7}
+  .cap-en{font-size:13px;margin-bottom:0}
   .hero-lead{font-size:15px;line-height:1.95}
   .hero-title{margin:16px 0 18px}
   .hero::before{width:110%;right:-40%;top:-10%}
@@ -122,6 +131,7 @@ p{margin:0}
 .service-grid{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--green-800)}
 .svc{padding:40px 36px 40px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:64px 1fr;gap:4px 24px;align-content:start}
 .svc:nth-child(2n){padding:40px 0 40px 36px;border-left:1px solid var(--line)}
+.svc-photo{grid-column:1/-1;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:2px;margin-bottom:24px;background:var(--paper-2)}
 .svc-icon{width:56px;height:56px;grid-row:span 3}
 .svc h3{font-family:var(--serif);font-size:22px;letter-spacing:.08em;color:var(--green-900)}
 .svc p{font-size:15px;color:var(--ink-soft);margin-top:8px}
@@ -173,7 +183,11 @@ p{margin:0}
 .sig-role{font-size:12px !important;color:var(--ink-soft) !important;margin:0 !important;line-height:1.5 !important}
 .sig-name{font-family:var(--serif);font-size:26px !important;letter-spacing:.2em;margin:0 !important;line-height:1.5 !important}
 .sig-meta{font-size:12px !important;color:var(--ink-soft) !important;margin:0 !important;line-height:1.5 !important}
-@media (max-width:860px){.message-grid{grid-template-columns:1fr;gap:0}.message-lead{font-size:22px !important}}
+.message-photo{grid-column:1/-1;margin:40px 0 0;position:relative}
+.message-photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:46% 50%;border-radius:2px}
+.message-photo::after{content:"";position:absolute;left:-14px;bottom:-14px;width:96px;height:96px;border-left:1px solid var(--brass);border-bottom:1px solid var(--brass);opacity:.7}
+@media (max-width:860px){.message-grid{grid-template-columns:1fr;gap:0}.message-lead{font-size:22px !important}
+  .message-photo{margin:28px 0 36px}.message-photo img{aspect-ratio:16/10}.message-photo::after{display:none}}
 
 /* flow */
 .flow{background:var(--green-800);color:#e9e3d3;background-image:none}
@@ -230,6 +244,9 @@ p{margin:0}
 .road-label{text-anchor:start;fill:var(--ink-soft)}
 .map-north{stroke:var(--ink-soft);stroke-width:1.5;fill:none}
 .map-label.xs:last-of-type{text-anchor:middle}
+.access-photo{margin:0 0 28px}
+.access-photo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:2px}
+.access-photo figcaption{font-size:12px;color:var(--ink-soft);margin-top:8px}
 .access-info{margin:0}
 .access-info div{display:grid;grid-template-columns:100px 1fr;padding:18px 0;border-bottom:1px solid var(--line);gap:12px}
 .access-info div:first-child{border-top:1px solid var(--green-800)}
