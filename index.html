@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PORTFOLIO｜動画・ホームページ・資料の制作見本</title>
-<meta name="description" content="ショート動画・ホームページ・LP・バナー・資料・データ整理の制作見本。作りたいものから選んで見られます。クラウドワークス・ランサーズでご依頼を承ります。">
+<title>PORTFOLIO｜VIDEO × WEB × AI</title>
+<meta name="description" content="ショート動画・ホームページ・LP・バナー・資料・データ整理の制作実績。クラウドワークス・ランサーズでご依頼を承ります。">
 <meta name="robots" content="noindex">
-<meta property="og:title" content="PORTFOLIO｜動画・ホームページ・資料の制作見本">
-<meta property="og:description" content="作りたいものから選べる制作見本集。動画はその場で再生、HP・LPは実際に操作できます。">
+<meta property="og:title" content="PORTFOLIO｜VIDEO × WEB × AI">
+<meta property="og:description" content="ショート動画・HP・LP・バナー・資料・データ整理の見本作品集">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230b0c0e'/%3E%3Crect x='4' y='4' width='8' height='8' fill='%23ff8a3d'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,227 +15,156 @@
 <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@700;900&family=Noto+Sans+JP:wght@400;500;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0b0c0e; --bg2:#14161a; --bg3:#1b1e23; --line:#262a31; --text:#edebe4; --sub:#a3a199;
-  --accent:#ff8a3d; --accent-ink:#1a0d03; --accent-soft:rgba(255,138,61,.12);
+  --bg:#0b0c0e; --bg2:#121418; --line:#24272d; --text:#edebe4; --sub:#9a988f;
+  --accent:#ff8a3d; --accent-ink:#1a0d03;
   --en:"Space Grotesk",system-ui,sans-serif;
   --head:"Zen Kaku Gothic New","Hiragino Sans","Yu Gothic",sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
 body{background:var(--bg);color:var(--text);font-family:"Noto Sans JP","Hiragino Sans","Yu Gothic",Meiryo,sans-serif;line-height:1.8;-webkit-font-smoothing:antialiased;
   background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:64px 64px;background-attachment:fixed}
 body::before{content:"";position:fixed;inset:0;background:radial-gradient(ellipse at 50% 0,transparent 0,var(--bg) 70%);pointer-events:none;z-index:-1}
 a{color:inherit}
 img,video{display:block;max-width:100%}
 .wrap{width:min(1120px,100% - 40px);margin-inline:auto}
-.en{font-family:var(--en);letter-spacing:.14em}
 
 /* header */
-header{position:sticky;top:0;z-index:20;background:rgba(11,12,14,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:20px}
+header{position:sticky;top:0;z-index:20;background:rgba(11,12,14,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .logo{font-family:var(--en);font-weight:700;letter-spacing:.14em;font-size:14px;text-decoration:none;display:flex;align-items:center;gap:10px}
 .logo i{width:10px;height:10px;background:var(--accent);display:inline-block}
-.gnav{display:flex;align-items:center;gap:26px}
-.gnav a{font-size:13px;font-weight:700;text-decoration:none;color:var(--sub);transition:color .2s}
-.gnav a:hover{color:var(--text)}
-.gnav a.cta{color:var(--accent-ink);background:var(--accent);padding:7px 16px}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 20px;border:1px solid var(--line);background:var(--bg2);text-decoration:none;font-size:14px;font-weight:700;transition:.2s}
-.btn::after{content:"";width:8px;height:8px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);margin-left:2px}
-.btn.down::after{transform:rotate(135deg);margin-top:-4px}
-.btn:hover{border-color:var(--text)}
-.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
-.btn.primary:hover{filter:brightness(1.08)}
+nav{display:flex;gap:28px}
+nav a{font-family:var(--en);font-size:13px;letter-spacing:.06em;text-decoration:none;color:var(--sub);transition:color .2s}
+nav a:hover{color:var(--text)}
 
 /* hero */
-.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;padding:44px 0 24px}
-.kicker{display:inline-flex;gap:10px;align-items:center;font-size:13px;font-weight:700;color:var(--sub);border:1px solid var(--line);background:var(--bg2);padding:6px 14px}
-.kicker b{color:var(--accent)}
-.kicker span{white-space:nowrap}
-h1{font-family:var(--head);font-weight:900;font-size:clamp(38px,5.6vw,64px);line-height:1.2;margin-top:20px}
+.hero{padding:96px 0 56px}
+.tags{display:flex;align-items:center;gap:10px;font-family:var(--en);font-size:12px;letter-spacing:.14em;margin-bottom:34px}
+.tags span{border:1px solid var(--line);padding:5px 12px;background:var(--bg2)}
+.tags em{color:var(--accent);font-style:normal}
+h1{font-family:var(--head);font-weight:900;font-size:clamp(44px,8.4vw,92px);line-height:1.18;letter-spacing:.01em}
 h1 mark{background:var(--accent);color:var(--accent-ink);padding:0 .08em;display:inline-block;line-height:1.12}
-.lead{margin-top:24px;font-weight:700;font-size:18px}
-.facts{list-style:none;margin-top:26px;display:grid;gap:10px}
-.facts li{display:flex;gap:12px;align-items:flex-start;font-size:15px}
-.facts li::before{content:"";flex:none;width:18px;height:18px;margin-top:4px;background:var(--accent);
-  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10.5l4 4 8-9' fill='none' stroke='black' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat;
-  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M4 10.5l4 4 8-9' fill='none' stroke='black' stroke-width='2.6'/%3E%3C/svg%3E") center/contain no-repeat}
-.hero .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
-.note{margin-top:22px;font-size:12.5px;color:var(--sub);border-left:2px solid var(--accent);padding-left:12px}
-/* hero collage of real works */
-.collage{position:relative;aspect-ratio:1/.9;max-width:500px;width:100%;justify-self:end}
-.collage a{position:absolute;display:block;border:1px solid var(--line);background:var(--bg2);box-shadow:0 30px 60px -30px rgba(0,0,0,.8);overflow:hidden;transition:transform .3s}
-.collage a:hover{transform:translateY(-4px);z-index:5}
-.collage img{width:100%;height:100%;object-fit:cover}
-.collage .c1{left:0;top:6%;width:66%;aspect-ratio:16/10}
-.collage .c2{right:0;top:0;width:34%;aspect-ratio:9/16;z-index:2}
-.collage .c3{left:12%;bottom:4%;width:58%;aspect-ratio:16/10;z-index:3}
-.collage span{position:absolute;left:0;bottom:0;background:rgba(11,12,14,.86);font-size:11px;font-weight:700;padding:4px 10px}
+.lead{margin-top:36px;display:flex;align-items:center;gap:14px;font-weight:700;font-size:17px}
+.lead::before{content:"";width:40px;height:2px;background:var(--accent)}
+.hero p.desc{margin-top:18px;color:var(--sub);max-width:34em}
+.hero .note{margin-top:22px;font-size:13px;color:var(--sub);border-left:2px solid var(--accent);padding-left:12px;max-width:40em}
+.pdf{display:inline-flex;align-items:center;gap:8px;margin-top:28px;font-family:var(--en);font-size:13px;letter-spacing:.06em;text-decoration:none;border-bottom:1px solid var(--sub);padding-bottom:2px}
+.arw{width:7px;height:7px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(-45deg);margin-left:4px}
+.pdf:hover{color:var(--accent);border-color:var(--accent)}
+
+/* marquee */
+.marquee{border-block:1px solid var(--line);overflow:hidden;background:var(--bg2);padding:14px 0}
+.marquee .track{display:flex;width:max-content;animation:mq 34s linear infinite}
+.marquee span{font-family:var(--en);font-weight:700;font-size:22px;letter-spacing:.08em;white-space:nowrap;padding-right:44px}
+.marquee span::after{content:"✳";color:var(--accent);margin-left:44px;font-size:16px}
+@keyframes mq{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.marquee .track{animation:none}}
+
+/* chips */
+.chips{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin:56px 0 0}
+.chips a{background:var(--bg);padding:16px 18px;text-decoration:none;font-weight:700;font-size:15px;transition:background .2s}
+.chips a:hover{background:var(--bg2)}
+.chips b{display:block;font-family:var(--en);font-size:11px;letter-spacing:.14em;color:var(--accent);font-weight:700}
 
 /* sections */
-section{padding:104px 0 0}
-.sec-head{display:flex;align-items:baseline;gap:18px;flex-wrap:wrap}
-.sec-head .en{font-size:13px;color:var(--accent)}
-h2{font-family:var(--head);font-weight:900;font-size:clamp(28px,4.2vw,42px);line-height:1.35}
-.sec-desc{color:var(--sub);margin:12px 0 36px;max-width:46em}
+section{padding:96px 0 0}
+.sec-head{display:flex;align-items:baseline;gap:18px;margin-bottom:12px}
+.sec-head .en{font-family:var(--en);font-size:13px;letter-spacing:.16em;color:var(--accent)}
+h2{font-family:var(--head);font-weight:900;font-size:clamp(30px,4.4vw,44px)}
+.sec-desc{color:var(--sub);margin-bottom:40px}
 
-/* menu: 作りたいものから選ぶ */
-.menu{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.menu a{display:grid;grid-template-rows:auto 1fr;border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--bg2);text-decoration:none;transition:background .2s,transform .2s}
-.menu a:hover{background:var(--bg3);transform:translateY(-3px)}
-.menu .th{aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid var(--line);background:#000}
-.menu .th img{width:100%;height:100%;object-fit:cover;object-position:top}
-.menu .th.v img{object-position:50% 30%}
-.menu .tx{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px}
-.menu .tx b{font-size:16px;line-height:1.55}
-.menu .tx small{font-size:12.5px;color:var(--sub);display:flex;justify-content:space-between;align-items:center;margin-top:auto}
-.menu .tx small::after{content:"見本へ";color:var(--accent);font-weight:700}
-.menu .ask{border-style:dashed;border-top:3px solid var(--accent);justify-content:center}
-.menu .ask .tx{justify-content:center;height:100%}
-.menu .ask .tx small::after{content:none}
-.menu .ask .tx small{color:var(--accent);font-weight:700;margin-top:6px}
-
-/* set (まとめて依頼) */
-.group-label{display:flex;align-items:center;gap:14px;margin:0 0 6px;font-size:13px;font-weight:700;color:var(--accent)}
-.group-label::after{content:"";flex:1;height:1px;background:var(--line)}
-.set-strip{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin:8px 0 18px;counter-reset:s}
-.set-strip li{position:relative}
-.set-strip li:not(:last-child)::after{content:"";position:absolute;right:-20px;top:42%;width:10px;height:10px;border-top:2px solid var(--accent);border-right:2px solid var(--accent);transform:rotate(45deg)}
-.set-strip a{display:block;text-decoration:none;border:1px solid var(--line);background:var(--bg2);transition:border-color .2s}
-.set-strip a:hover{border-color:var(--accent)}
-.set-strip .th{display:block;aspect-ratio:16/10;overflow:hidden;background:#000}
-.set-strip .th img{width:100%;height:100%;object-fit:cover;object-position:top}
-.set-strip .tx{display:block;padding:12px 14px 14px}
-.set-strip .tx em{font-style:normal;font-family:var(--en);font-size:11px;letter-spacing:.14em;color:var(--accent)}
-.set-strip .tx b{display:block;font-size:15px}
-.set-strip .tx small{display:block;font-size:12.5px;color:var(--sub);line-height:1.6;margin-top:2px}
-.set-note{font-size:13px;color:var(--sub);background:var(--accent-soft);border:1px solid rgba(255,138,61,.3);padding:10px 16px;margin-bottom:8px}
-.set-note b{color:var(--text)}
-
-/* case card */
-.case{border:1px solid var(--line);background:var(--bg2);margin-top:24px}
-.case:target{outline:2px solid var(--accent);outline-offset:4px}
-.case-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px 24px;border-bottom:1px solid var(--line)}
-.case-top .no{font-family:var(--en);font-weight:700;font-size:22px;color:var(--accent);line-height:1}
-.case-top .cat{font-size:12px;font-weight:700;border:1px solid var(--line);padding:3px 10px;background:var(--bg)}
-.case-top .dur{font-size:12px;color:var(--sub)}
-.case-top .set{margin-left:auto;font-size:12px;color:var(--accent);font-weight:700}
-.case-body{display:grid;grid-template-columns:minmax(0,400px) 1fr;gap:40px;padding:28px 24px 30px}
-.case h3{font-family:var(--head);font-weight:900;font-size:clamp(21px,2.4vw,26px);line-height:1.5}
-.ask-q{margin-top:18px;position:relative;background:var(--bg);border:1px solid var(--line);padding:14px 18px 14px 18px}
-.ask-q::before{content:"ご依頼";position:absolute;top:-10px;left:14px;background:var(--accent);color:var(--accent-ink);font-size:11px;font-weight:700;padding:1px 8px}
-.ask-q p{font-size:15px;font-weight:500}
-.did-h{margin-top:22px;font-size:12px;font-weight:700;color:var(--sub);letter-spacing:.08em}
-.points{list-style:none;margin:8px 0 0;display:grid;gap:8px}
-.points li{position:relative;padding-left:22px;font-size:14px}
-.points li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:2px;background:var(--accent)}
-.meta{display:grid;grid-template-columns:repeat(3,auto);justify-content:start;gap:4px 28px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:13px}
-.meta dt{color:var(--sub);font-size:11.5px}
-.meta dd{font-weight:500}
-.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
-/* media */
+/* works */
+.work{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:48px;padding:48px 0;border-top:1px solid var(--line)}
+.work:nth-of-type(even){grid-template-columns:1fr minmax(0,420px)}
+.work:nth-of-type(even) .media{order:2}
 .media video{width:100%;background:#000;border:1px solid var(--line)}
-.media.vertical{max-width:300px;width:100%;margin-inline:auto}
+.media.vertical{max-width:340px;width:100%;margin-inline:auto}
 .media.vertical video{aspect-ratio:9/16}
 .media.wide video{aspect-ratio:16/9}
-.media.shot a{display:block;overflow:hidden;border:1px solid var(--line)}
-.media.shot img{width:100%;height:auto;transition:transform .3s}
+.media.shot img{width:100%;border:1px solid var(--line);transition:transform .3s}
+.media.shot a{display:block;overflow:hidden}
 .media.shot a:hover img{transform:scale(1.02)}
 .markers{list-style:none;margin-top:12px;display:grid;gap:6px}
 .markers button{all:unset;cursor:pointer;display:flex;gap:12px;font-size:13px;color:var(--sub);width:100%}
 .markers button:hover,.markers button:focus-visible{color:var(--text)}
 .markers button:focus-visible{outline:1px solid var(--accent)}
 .markers span{font-family:var(--en);color:var(--accent);min-width:2.8em}
-.markers-h{font-size:11.5px;color:var(--sub);margin-top:14px}
+.num{font-family:var(--en);font-size:44px;font-weight:700;line-height:1;color:var(--accent);display:flex;align-items:baseline;gap:14px}
+.num span{font-family:"Noto Sans JP",sans-serif;font-size:13px;color:var(--sub);font-weight:500}
+.work h3{font-family:var(--head);font-weight:900;font-size:clamp(22px,2.6vw,28px);line-height:1.45;margin:16px 0 22px}
+.work dl{display:grid;gap:0;border-top:1px solid var(--line)}
+.work dl div{display:grid;grid-template-columns:5.5em 1fr;padding:10px 0;border-bottom:1px solid var(--line);font-size:14px}
+.work dt{color:var(--sub)}
+.points{list-style:none;margin:20px 0 24px;display:grid;gap:8px}
+.points li{position:relative;padding-left:22px;font-size:14px}
+.points li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:2px;background:var(--accent)}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border:1px solid var(--line);text-decoration:none;font-size:14px;font-weight:700;transition:.2s}
+.btn::after{content:"";width:8px;height:8px;border-top:2px solid currentColor;border-right:2px solid currentColor;transform:rotate(45deg);margin-left:2px}
+.btn:hover{border-color:var(--text)}
+.btn.primary{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.primary:hover{filter:brightness(1.08)}
 
-/* price table */
-.price{width:100%;border-collapse:collapse;background:var(--bg2);border:1px solid var(--line);border-top:3px solid var(--accent)}
-.price th,.price td{text-align:left;padding:15px 20px;border-bottom:1px solid var(--line);font-size:14.5px;vertical-align:top}
-.price thead th{font-size:12px;color:var(--sub);font-weight:700;background:var(--bg)}
-.price tbody th{font-weight:700;white-space:nowrap}
-.price td a{color:var(--accent);font-weight:700;text-decoration:none;white-space:nowrap}
-.price-note{font-size:13px;color:var(--sub);margin-top:12px}
-.terms{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc div{border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--bg2);padding:26px 26px 28px}
+.svc b{display:block;font-family:var(--en);font-size:11px;letter-spacing:.14em;color:var(--accent)}
+.svc h3{font-family:var(--head);font-size:20px;font-weight:900;margin:6px 0 10px}
+.svc p{font-size:14px;color:var(--sub)}
+.terms{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:16px}
 .terms div{border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--bg2);padding:20px 24px 22px}
 .terms dt{font-size:13px;color:var(--sub)}
-.terms dd{font-weight:700;font-size:17px;margin-top:4px}
+.terms dd{font-weight:700;margin-top:6px;line-height:1.7}
 
 /* flow */
-.flow{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:f}
-.flow li{border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--bg2);padding:24px 22px}
-.flow li::before{counter-increment:f;content:"0" counter(f);font-family:var(--en);font-weight:700;font-size:30px;color:var(--accent);display:block;line-height:1;margin-bottom:12px}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:f}
+.flow li{border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--bg2);padding:24px 22px;position:relative}
+.flow li::before{counter-increment:f;content:"0" counter(f);font-family:var(--en);font-weight:700;font-size:32px;color:var(--accent);display:block;line-height:1;margin-bottom:12px}
 .flow h3{font-size:18px;font-weight:700;margin-bottom:6px}
 .flow p{font-size:14px;color:var(--sub)}
 
 /* contact */
-.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .contact>div{border:1px solid var(--line);border-top:3px solid var(--accent);background:var(--bg2);padding:26px 26px 28px}
 .contact dt{display:flex;align-items:baseline;gap:10px;font-size:13px;color:var(--sub)}
 .contact dt b{font-family:var(--en);font-size:11px;letter-spacing:.16em;color:var(--accent)}
 .contact dd{margin-top:14px}
-.contact dd strong{display:block;font-family:var(--head);font-weight:900;font-size:23px;line-height:1.45}
+.contact dd strong{display:block;font-family:var(--head);font-weight:900;font-size:24px;line-height:1.45;color:var(--text)}
 .contact dd span{display:block;margin-top:10px;font-size:14px;line-height:1.75;color:var(--sub)}
 footer{padding:80px 0 40px;font-family:var(--en);font-size:12px;color:var(--sub);letter-spacing:.1em}
 
-@media (max-width:960px){
-  .hero{grid-template-columns:1fr;gap:40px;padding:56px 0 48px}
-  .collage{justify-self:center;max-width:440px}
-  .menu{grid-template-columns:repeat(2,1fr)}
-  .set-strip{grid-template-columns:repeat(2,1fr);gap:14px}
-  .set-strip li::after{display:none}
-  .case-body{grid-template-columns:1fr;gap:26px}
-}
-@media (max-width:720px){
-  .gnav a:not(.cta){display:none}
-  .kicker{flex-wrap:wrap;gap:2px 12px;font-size:12px}
-  section{padding-top:76px}
-  .menu{grid-template-columns:1fr 1fr;gap:10px}
-  .menu .tx{padding:12px 12px 14px}
-  .menu .tx b{font-size:14px}
-  .case-top{padding:12px 16px}
-  .case-top .set{margin-left:0;width:100%}
-  .case-body{padding:22px 16px 24px}
-  .media.vertical{max-width:260px}
-  .meta{grid-template-columns:1fr;gap:2px}
-  .meta div{display:flex;gap:12px}
-  .meta dt{flex:none;width:3.6em}
-  .markers button{padding:10px 0}
-  .price td a{display:inline-block;padding:10px 8px;margin:-6px 0}
-  .terms,.flow,.contact{grid-template-columns:1fr}
-  .price thead{display:none}
-  .price,.price tbody,.price tr,.price th,.price td{display:block}
-  .price tr{padding:14px 16px;border-bottom:1px solid var(--line)}
-  .price th,.price td{padding:2px 0;border:0}
-  .price td[data-h]::before{content:attr(data-h)"：";color:var(--sub);font-size:12px}
+@media (max-width:860px){
+  nav{display:none}
+  .hero{padding:64px 0 40px}
+  .chips{grid-template-columns:repeat(2,1fr)}
+  .work,.work:nth-of-type(even){grid-template-columns:1fr;gap:28px}
+  .work:nth-of-type(even) .media{order:0}
+  .media.vertical{max-width:300px}
+  .svc,.terms,.flow,.contact{grid-template-columns:1fr}
+  .contact dd strong{font-size:21px}
+  section{padding-top:72px}
 }
 .pposter{display:none}
 @media print{
-  @page{size:A4;margin:10mm 12mm}
+  @page{size:A4;margin:0}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-  html{scroll-behavior:auto;background:var(--bg)}
-  body{background:var(--bg);background-image:none;padding:0}
-  .group-label,.sec-head,.sec-desc,.group-title{break-after:avoid}
-  .set-strip{break-inside:avoid}
-  .points li{font-size:12px}
-  .ask-q p{font-size:13px}
+  body{background:var(--bg);background-image:none;padding:10mm 12mm}
   .wrap{width:100%}
-  header,footer,.markers,.markers-h,video,.menu-sec,.collage,.hero .actions{display:none!important}
-  .hero{grid-template-columns:1fr;padding:12px 0 8px}
-  h1{font-size:52px}
-  section{padding-top:28px}
+  h1{font-size:56px}
+  .sec-desc{margin-bottom:16px}
+  header,.marquee,.markers,video,.pdf,.chips{display:none}
   .pposter{display:block;width:100%;border:1px solid var(--line)}
   .media.vertical{max-width:170px}
-  .case{break-inside:avoid;margin-top:16px}
-  .case-body{grid-template-columns:150px 1fr;gap:22px;padding:14px 18px}
-  .media.vertical{max-width:130px}
-  .media.shot,.media.wide{max-width:150px}
-  .case h3{font-size:18px}
-  .set-strip{gap:16px}
-  .links .btn{border:none;padding:0;color:var(--accent);background:none}
-  .flow,.terms,.contact{grid-template-columns:repeat(3,1fr)}
+  .hero{padding:24px 0}
+  section{padding-top:32px}
+  .work,.work:nth-of-type(even){grid-template-columns:200px 1fr;gap:28px;padding:20px 0;break-inside:auto;page-break-inside:auto}
+  .work .body{break-inside:avoid}
+  .work .media.shot,.work .media.wide{max-width:220px}
+  .work:nth-of-type(even) .media{order:0}
+  .svc{grid-template-columns:repeat(3,1fr)}
   .flow{grid-template-columns:repeat(4,1fr)}
-  .price,.terms,.flow{break-inside:avoid}
+  .links .btn{border:none;padding:0;color:var(--accent);background:none}
 }
 </style>
 </head>
@@ -243,199 +172,159 @@ footer{padding:80px 0 40px;font-family:var(--en);font-size:12px;color:var(--sub)
 <header>
   <div class="wrap">
     <a class="logo" href="#top"><i></i>PORTFOLIO</a>
-    <nav class="gnav" aria-label="ページ内リンク">
-      <a href="#menu">作りたいもの</a><a href="#works">作品</a><a href="#price">納品・日数</a><a href="#flow">進め方</a><a class="cta" href="#contact">相談する</a>
-    </nav>
+    <nav aria-label="ページ内リンク"><a href="#works">Works</a><a href="#service">Service</a><a href="#flow">Flow</a><a href="#contact">Contact</a></nav>
   </div>
 </header>
 
 <main id="top">
-  <div class="wrap">
-    <div class="hero">
-      <div>
-        <p class="kicker"><span><b>動画</b> × <b>Web</b> × <b>資料</b></span><span>ひとりで制作しています</span></p>
-        <h1><mark>伝わる</mark>まで、<br>つくり込む。</h1>
-        <p class="lead">動画も、サイトも、資料も。最初から最後まで同じ人が担当します。</p>
-        <ul class="facts">
-          <li>見本8点。動画はこのページで再生、HP・LPは実際に操作できます</li>
-          <li>作業の前に、金額と納期をお伝えします</li>
-          <li>修正は2回まで無料です</li>
-        </ul>
-        <div class="actions">
-          <a class="btn primary down" href="#menu">作りたいものから見本を探す</a>
-          <a class="btn" href="portfolio.pdf" target="_blank" rel="noopener">PDF版を開く</a>
-        </div>
-        <p class="note">掲載している作品は、架空の店・会社を題材にした見本です。実在の店・会社・人物とは関係ありません。</p>
-      </div>
-      <div class="collage" aria-label="作品の一部">
-        <a class="c1" href="#web-lp"><img src="works/web-lp/thumb.jpg" alt="家事代行のLP" width="1200" height="750"><span>LP</span></a>
-        <a class="c2" href="#v2-kaji"><img src="works/v2-kaji/thumb.jpg" alt="家事代行の紹介ショート動画" width="540" height="960"><span>ショート動画</span></a>
-        <a class="c3" href="#web-hp"><img src="works/web-hp/thumb.jpg" alt="会計事務所のホームページ" width="1200" height="750"><span>ホームページ</span></a>
-      </div>
-    </div>
+  <div class="hero wrap">
+    <div class="tags"><span>VIDEO</span><em>✳</em><span>WEB</span><em>✳</em><span>AI</span></div>
+    <h1><mark>伝わる</mark>まで、<br>つくり込む。</h1>
+    <p class="lead">動画も、サイトも、資料も。ひとりで最後まで。</p>
+    <p class="desc">ショート動画、ホームページ・LP、バナー、提案資料、データ整理まで。AIで速く作り、人の目で細かく仕上げます。</p>
+    <p class="note">このページの作品は、架空の店・会社を題材にした見本です。実在の店・会社・人物とは関係ありません。</p>
+    <a class="pdf" href="portfolio.pdf" target="_blank" rel="noopener">PDF版を開く<span class="arw"></span></a>
+  </div>
 
-    <section id="menu" class="menu-sec" style="padding-top:36px">
-      <div class="sec-head"><span class="en">MENU</span><h2>何を作りたいですか？</h2></div>
-      <p class="sec-desc">ご依頼の内容に近いものを押すと、その見本へ移動します。</p>
-      <nav class="menu" aria-label="作りたいもの"><a href="#v2-kaji"><span class="th v"><img src="works/v2-kaji/thumb.jpg" alt="" loading="lazy"></span><span class="tx"><b>SNS用のショート動画がほしい</b><small>見本 01・05</small></span></a><a href="#v3-op"><span class="th"><img src="works/v3-op/thumb.jpg" alt="" loading="lazy"></span><span class="tx"><b>会社紹介・YouTubeのオープニングを作りたい</b><small>見本 06</small></span></a><a href="#web-hp"><span class="th"><img src="works/web-hp/thumb.jpg" alt="" loading="lazy"></span><span class="tx"><b>ホームページを作りたい</b><small>見本 07</small></span></a><a href="#web-lp"><span class="th"><img src="works/web-lp/thumb.jpg" alt="" loading="lazy"></span><span class="tx"><b>申し込みを増やすLPがほしい</b><small>見本 03</small></span></a><a href="#graphic"><span class="th"><img src="works/graphic/thumb.jpg" alt="" loading="lazy"></span><span class="tx"><b>広告バナー・インスタ投稿を作りたい</b><small>見本 02</small></span></a><a href="#doc"><span class="th"><img src="works/doc/thumb.jpg" alt="" loading="lazy"></span><span class="tx"><b>提案資料・営業資料を整えたい</b><small>見本 04</small></span></a><a href="#data"><span class="th"><img src="works/data/thumb.jpg" alt="" loading="lazy"></span><span class="tx"><b>Excelの名簿やデータを整理したい</b><small>見本 08</small></span></a><a class="ask" href="#contact"><span class="tx"><b>まだ決まっていない／<br>まとめて相談したい</b><small>ご連絡方法を見る</small></span></a></nav>
-    </section>
+  <div class="marquee" aria-hidden="true"><div class="track">
+    <span>SHORT VIDEO</span><span>MOTION GRAPHICS</span><span>WEB DESIGN</span><span>LANDING PAGE</span><span>BANNER</span><span>DOCUMENT</span><span>DATA</span>
+    <span>SHORT VIDEO</span><span>MOTION GRAPHICS</span><span>WEB DESIGN</span><span>LANDING PAGE</span><span>BANNER</span><span>DOCUMENT</span><span>DATA</span>
+  </div></div>
+
+  <div class="wrap">
+    <nav class="chips" aria-label="作品一覧"><a href="#v1-gmail"><b>VIDEO</b>Gmail時短ワザ</a><a href="#v2-kaji"><b>VIDEO</b>家事代行の紹介</a><a href="#v3-op"><b>MOVIE</b>企業オープニング</a><a href="#web-hp"><b>WEB</b>会計事務所のHP</a><a href="#web-lp"><b>LP</b>家事代行のLP</a><a href="#graphic"><b>GRAPHIC</b>バナー・投稿</a><a href="#doc"><b>DOCUMENT</b>提案資料</a><a href="#data"><b>DATA</b>顧客名簿の整理</a></nav>
 
     <section id="works">
       <div class="sec-head"><span class="en">WORKS</span><h2>作品</h2></div>
-      <p class="sec-desc">どの作品も「ご依頼 → やったこと → 納品物」の順にまとめています。</p>
-
-      <p class="group-label">まとめてのご依頼（見本）</p>
-      <h3 class="group-title" style="font-family:var(--head);font-weight:900;font-size:clamp(22px,3vw,30px);margin:6px 0 8px">1つのお店の発信を、まるごと。</h3>
-      <p class="sec-desc" style="margin:0 0 20px">架空の家事代行「ととのえ家事」の初回お試しキャンペーンを想定して、4点をセットで作りました。知ってもらう → 目に留めてもらう → 申し込んでもらう → 法人にも広げる、の流れです。</p>
-      <ol class="set-strip"><li><a href="#v2-kaji"><span class="th"><img src="works/v2-kaji/thumb.jpg" alt="" loading="lazy" style="object-position:50% 12%"></span><span class="tx"><em>01</em><b>知ってもらう</b><small>SNSで流す紹介動画</small></span></a></li><li><a href="#graphic"><span class="th"><img src="works/graphic/thumb.jpg" alt="" loading="lazy" style="object-position:top"></span><span class="tx"><em>02</em><b>目に留めてもらう</b><small>広告バナーとインスタ投稿</small></span></a></li><li><a href="#web-lp"><span class="th"><img src="works/web-lp/thumb.jpg" alt="" loading="lazy" style="object-position:top"></span><span class="tx"><em>03</em><b>申し込んでもらう</b><small>お試しプランのLP</small></span></a></li><li><a href="#doc"><span class="th"><img src="works/doc/thumb.jpg" alt="" loading="lazy" style="object-position:top"></span><span class="tx"><em>04</em><b>法人にも広げる</b><small>人事担当者向けの提案資料</small></span></a></li></ol>
-      <p class="set-note"><b>4点とも、料金・条件・色・言葉をそろえています。</b>料金と条件はLPを基準にして、動画・バナー・資料でも同じ表記にしました。</p>
+      <p class="sec-desc">動画3本・HP・LP・バナー・資料・データ整理の8点。動画はこのページで再生でき、HPとLPは実際に開けます。</p>
       
-      <article class="case" id="v2-kaji">
-        <div class="case-top"><span class="no">01</span><span class="cat">ショート動画</span><span class="dur">27秒</span><span class="set">ととのえ家事セット：知ってもらう</span></div>
-        <div class="case-body">
-          <div class="media vertical">
-          <video controls playsinline preload="none" poster="works/v2-kaji/poster.jpg" src="works/v2-kaji/video.mp4"
-            aria-label="家事代行「ととのえ家事」のサービス紹介ショート（27秒）"></video>
-          <img class="pposter" src="works/v2-kaji/poster.jpg" alt="" aria-hidden="true"><p class="markers-h">見どころ（押すとその場面から再生）</p><ol class="markers"><li><button type="button" data-t="0:07"><span>0:07</span>料金をカウントアップで表示</button></li><li><button type="button" data-t="0:17"><span>0:17</span>利用の流れ3ステップ</button></li><li><button type="button" data-t="0:22"><span>0:22</span>店名と初回お試しプラン</button></li></ol>
-        </div>
-          <div class="body">
-            <h3>家事代行「ととのえ家事」のサービス紹介ショート</h3>
-            <div class="ask-q"><p>サービス内容と料金、申し込みの流れが30秒以内で伝わるSNS用の紹介動画がほしい</p></div>
-            <p class="did-h">やったこと</p>
-            <ul class="points"><li>ベージュ×テラコッタの配色で、家・洗濯物・鍋などのフラットイラストをすべてコードで描画</li><li>料金（税込）をカウントアップで見せ、スポット8,800円／隔週7,700円／毎週7,150円を棒グラフで比較</li><li>特典や比較の条件（はじめての方1世帯1回かぎり／各プラン2時間・スポットとの比較 など）を数字のすぐ下に表示し、景品表示法に配慮</li></ul>
-            <dl class="meta"><div><dt>担当</dt><dd>構成・コピー・イラスト・モーショングラフィックス・BGM/効果音制作・編集</dd></div><div><dt>期間</dt><dd>約3日</dd></div><div><dt>納品物</dt><dd>MP4（縦1080×1920）</dd></div></dl>
-            
-          </div>
-        </div>
-      </article>
-      <article class="case" id="graphic">
-        <div class="case-top"><span class="no">02</span><span class="cat">バナー・SNS投稿</span><span class="set">ととのえ家事セット：目に留めてもらう</span></div>
-        <div class="case-body">
-          <div class="media shot"><a href="works/graphic/index.html" target="_blank" rel="noopener">
-          <img src="works/graphic/thumb.jpg" alt="家事代行「ととのえ家事」初回お試しキャンペーンのバナーとカルーセル投稿" width="1280" height="800" loading="lazy"></a></div>
-          <div class="body">
-            <h3>家事代行「ととのえ家事」初回お試しキャンペーンのバナーとカルーセル投稿</h3>
-            <div class="ask-q"><p>初回お試しキャンペーンの広告バナーと、インスタに載せるカルーセル投稿を一式つくってほしい</p></div>
-            <p class="did-h">やったこと</p>
-            <ul class="points"><li>バナー2サイズ（1200×628・1080×1080）とカルーセル5枚（1080×1350）を、同じ色・同じイラストで統一</li><li>カルーセルは「興味→悩み→解決→料金と条件→申込方法」の5枚で、1枚ずつ読み進められる流れに</li><li>キャンペーン条件は料金のすぐ下に4か所とも同じ文で記載し、書き出し時にプログラムで一致を確認</li></ul>
-            <dl class="meta"><div><dt>担当</dt><dd>構成・コピー・イラスト・デザイン・書き出し</dd></div><div><dt>期間</dt><dd>約3日</dd></div><div><dt>納品物</dt><dd>PNG・JPG（サイズ違いをセットで）</dd></div></dl>
-            <div class="links"><a class="btn primary" href="works/graphic/index.html" target="_blank" rel="noopener">全点を見る</a><a class="btn" href="works/graphic/banner_1200x628.png" target="_blank" rel="noopener">横長バナー（PNG）</a></div>
-          </div>
-        </div>
-      </article>
-      <article class="case" id="web-lp">
-        <div class="case-top"><span class="no">03</span><span class="cat">LP</span><span class="set">ととのえ家事セット：申し込んでもらう</span></div>
-        <div class="case-body">
-          <div class="media shot"><a href="works/web-lp/index.html" target="_blank" rel="noopener">
-          <img src="works/web-lp/thumb.jpg" alt="家事代行「ととのえ家事」のLP" width="1200" height="750" loading="lazy"></a></div>
-          <div class="body">
-            <h3>家事代行「ととのえ家事」のLP</h3>
-            <div class="ask-q"><p>共働きの30〜40代向けに、初回お試しプランの申込みを増やすLPを作ってほしい</p></div>
-            <p class="did-h">やったこと</p>
-            <ul class="points"><li>ファーストビューにチケット型のカードを置き、料金（2時間 5,500円・税込）・特典・申込ボタンを1か所に集約。特典の対象条件はすぐ下に同じカードの中で明記</li><li>キャンセル規定（2日前18時まで無料／前日50%／当日100%）を隠さず表で掲載し、金額の例も添えた</li><li>申込フォームは9項目の入力チェックつき（カタカナ・電話番号の桁数・3日後以降の日付・同意など）。送信ボタンに「デモのため送信されません」と表示し、外部には一切送信せず完了画面で入力内容を確認できる</li></ul>
-            <dl class="meta"><div><dt>担当</dt><dd>構成・コピー・デザイン・イラスト（SVG）・コーディング</dd></div><div><dt>期間</dt><dd>約5日</dd></div><div><dt>納品物</dt><dd>HTML一式（スマホ対応・申込フォームつき）</dd></div></dl>
-            <div class="links"><a class="btn primary" href="works/web-lp/index.html" target="_blank" rel="noopener">LPを開く</a><a class="btn" href="works/web-lp/mobile.jpg" target="_blank" rel="noopener">スマホ画面を見る</a></div>
-          </div>
-        </div>
-      </article>
-      <article class="case" id="doc">
-        <div class="case-top"><span class="no">04</span><span class="cat">提案資料</span><span class="set">ととのえ家事セット：法人にも広げる</span></div>
-        <div class="case-body">
-          <div class="media shot"><a href="works/doc/index.html" target="_blank" rel="noopener">
-          <img src="works/doc/thumb.jpg" alt="家事代行「ととのえ家事」法人向け福利厚生プランの提案資料" width="1280" height="800" loading="lazy"></a></div>
-          <div class="body">
-            <h3>家事代行「ととのえ家事」法人向け福利厚生プランの提案資料</h3>
-            <div class="ask-q"><p>法人向けの福利厚生プランを、人事担当者に説明できる提案資料にまとめてほしい</p></div>
-            <p class="did-h">やったこと</p>
-            <ul class="points"><li>表紙・課題・提案概要・料金・導入の流れ・効果の測り方・FAQ・お問い合わせの全9ページ構成</li><li>根拠を示せない統計の数字は使わず、効果は「導入前・3か月後・6か月後の同じ設問アンケート」で測る提案に</li><li>料金は3プランをすべて税込で比較表示。税務の扱いなど会社ごとに変わることは言い切らない書き方に</li></ul>
-            <dl class="meta"><div><dt>担当</dt><dd>構成・文章・デザイン・図解</dd></div><div><dt>期間</dt><dd>約4日</dd></div><div><dt>納品物</dt><dd>PowerPoint・PDF</dd></div></dl>
-            <div class="links"><a class="btn primary" href="works/doc/index.html" target="_blank" rel="noopener">資料をめくって見る</a><a class="btn" href="works/doc/totonoe_corporate_plan.pdf" target="_blank" rel="noopener">PDF</a><a class="btn" href="works/doc/totonoe_corporate_plan.pptx" target="_blank" rel="noopener" download>PowerPoint</a></div>
-          </div>
-        </div>
-      </article>
-
-      <p class="group-label" style="margin-top:72px">単品のご依頼（見本）</p>
-      
-      <article class="case" id="v1-gmail">
-        <div class="case-top"><span class="no">05</span><span class="cat">ショート動画</span><span class="dur">25秒</span></div>
-        <div class="case-body">
-          <div class="media vertical">
-          <video controls playsinline preload="none" poster="works/v1-gmail/poster.jpg" src="works/v1-gmail/video.mp4"
-            aria-label="「Gmail時短ワザ3選」顔出しなしの解説ショート（25秒）"></video>
-          <img class="pposter" src="works/v1-gmail/poster.jpg" alt="" aria-hidden="true"><p class="markers-h">見どころ（押すとその場面から再生）</p><ol class="markers"><li><button type="button" data-t="0:04"><span>0:04</span>ワザ1：Eキーでアーカイブ</button></li><li><button type="button" data-t="0:10"><span>0:10</span>ワザ2：/キーで検索へジャンプ</button></li><li><button type="button" data-t="0:16"><span>0:16</span>ワザ3：Cで作成→Ctrl+Enterで送信</button></li></ol>
-        </div>
-          <div class="body">
-            <h3>「Gmail時短ワザ3選」顔出しなしの解説ショート</h3>
-            <div class="ask-q"><p>顔出し・ナレーションなしで、音を消して見ても分かるPC操作の解説ショートを作ってほしい</p></div>
-            <p class="did-h">やったこと</p>
-            <ul class="points"><li>メール画面は汎用デザインでコードから1コマずつ描画（実在ロゴ・商標デザインは不使用）</li><li>押すキーが光る・カーソルが動く・一覧が変わる流れで、0.7〜1.5秒ごとに画面が動き続ける構成</li><li>冒頭1.5秒でフック、各ワザに見出し・下部字幕、最後に「保存して試してね」で保存を促す</li></ul>
-            <dl class="meta"><div><dt>担当</dt><dd>構成・台本・画面再現デザイン・アニメーション・BGM/効果音制作・編集</dd></div><div><dt>期間</dt><dd>約3日</dd></div><div><dt>納品物</dt><dd>MP4（縦1080×1920）</dd></div></dl>
-            
-          </div>
-        </div>
-      </article>
-      <article class="case" id="v3-op">
-        <div class="case-top"><span class="no">06</span><span class="cat">オープニング動画</span><span class="dur">14秒</span></div>
-        <div class="case-body">
-          <div class="media wide">
-          <video controls playsinline preload="none" poster="works/v3-op/poster.jpg" src="works/v3-op/video.mp4"
-            aria-label="株式会社ミライノートのブランディングOP（14秒）"></video>
-          <img class="pposter" src="works/v3-op/poster.jpg" alt="" aria-hidden="true"><p class="markers-h">見どころ（押すとその場面から再生）</p><ol class="markers"><li><button type="button" data-t="0:02"><span>0:02</span>白フチの枠が全面へ広がる「IMAGINATION」</button></li><li><button type="button" data-t="0:05"><span>0:05</span>ひし形の縞が弾ける「QUESTION→ANSWER」</button></li><li><button type="button" data-t="0:12"><span>0:12</span>社名「MIRAI NOTE,INC」で締め</button></li></ol>
-        </div>
-          <div class="body">
-            <h3>株式会社ミライノートのブランディングOP</h3>
-            <div class="ask-q"><p>会社紹介動画やYouTubeの冒頭に使う、白黒でかっこいい英字のオープニングを作ってほしい</p></div>
-            <p class="did-h">やったこと</p>
-            <ul class="points"><li>約14秒・17カットを117.5BPMの拍に合わせて切り替え、文字の動きと音のヒットを揃えた</li><li>写真を使わず、罫線・ドット方眼・紙の束など「ノート」を連想させる白黒グラフィック8枚をコードで描画</li><li>IDEA→FUTURE→…→Write the Future と英語の言葉を1本の流れで読めるように構成し、最後に社名で締める</li></ul>
-            <dl class="meta"><div><dt>担当</dt><dd>構成・コピー（英字）・モーションデザイン・グラフィック・BGM制作</dd></div><div><dt>期間</dt><dd>約2日</dd></div><div><dt>納品物</dt><dd>MP4（横1920×1080）</dd></div></dl>
-            
-          </div>
-        </div>
-      </article>
-      <article class="case" id="web-hp">
-        <div class="case-top"><span class="no">07</span><span class="cat">ホームページ</span></div>
-        <div class="case-body">
-          <div class="media shot"><a href="works/web-hp/index.html" target="_blank" rel="noopener">
-          <img src="works/web-hp/thumb.jpg" alt="税理士事務所「みどり会計事務所」のホームページ" width="1200" height="750" loading="lazy"></a></div>
-          <div class="body">
-            <h3>税理士事務所「みどり会計事務所」のホームページ</h3>
-            <div class="ask-q"><p>個人事業主や小さな会社の方に「相談しやすそう」と思ってもらえる、落ち着いた事務所サイトを作りたい</p></div>
-            <p class="did-h">やったこと</p>
-            <ul class="points"><li>スマホでは画面下に「電話する」「無料相談を予約」を常に表示。入力のじゃまにならないよう、お問い合わせ欄では自動で隠れる</li><li>料金表は帳簿の罫線をモチーフにし、7項目すべて税込で表示。年額の計算例（記帳代行＋確定申告＝187,000円）も添えて、総額をイメージしやすく</li><li>事務所の雰囲気が伝わるよう写真を7点配置（CC0素材・長辺1024px以下に最適化して合計約410KB）。アイコン5点と簡易地図はSVGで作成</li></ul>
-            <dl class="meta"><div><dt>担当</dt><dd>構成・コピー・デザイン・イラスト（SVG）・コーディング</dd></div><div><dt>期間</dt><dd>約5日</dd></div><div><dt>納品物</dt><dd>HTML一式（スマホ対応）</dd></div></dl>
-            <div class="links"><a class="btn primary" href="works/web-hp/index.html" target="_blank" rel="noopener">サイトを開く</a><a class="btn" href="works/web-hp/mobile.jpg" target="_blank" rel="noopener">スマホ画面を見る</a></div>
-          </div>
-        </div>
-      </article>
-      <article class="case" id="data">
-        <div class="case-top"><span class="no">08</span><span class="cat">データ整理</span></div>
-        <div class="case-body">
-          <div class="media shot"><a href="works/data/index.html" target="_blank" rel="noopener">
-          <img src="works/data/thumb.jpg" alt="顧客名簿300件の整理（表記ゆれ統一・重複削除・集計とグラフ）" width="1280" height="800" loading="lazy"></a></div>
-          <div class="body">
-            <h3>顧客名簿300件の整理（表記ゆれ統一・重複削除・集計とグラフ）</h3>
-            <div class="ask-q"><p>表記がバラバラで重複もある顧客名簿を、使える形に整えて集計もしてほしい</p></div>
-            <p class="did-h">やったこと</p>
-            <ul class="points"><li>全角半角・ハイフン有無・「東京」と「東京都」・和暦や文字の日付など、1,196か所の表記ゆれを統一</li><li>同じ氏名で電話かメールが一致する16行を重複として統合し、300行を284件に整理</li><li>補えない空欄は推測で埋めず「要確認」列に理由を記載。直した内容と件数は作業ログシートに記録</li></ul>
-            <dl class="meta"><div><dt>担当</dt><dd>データ整理・集計・グラフ作成・作業ログ作成</dd></div><div><dt>期間</dt><dd>約2日</dd></div><div><dt>納品物</dt><dd>Excel・CSV（作業ログつき）</dd></div></dl>
-            <div class="links"><a class="btn primary" href="works/data/index.html" target="_blank" rel="noopener">整理の内容を見る</a><a class="btn" href="works/data/customer_list_cleanup.xlsx" target="_blank" rel="noopener" download>Excel</a><a class="btn" href="works/data/customer_list_clean.csv" target="_blank" rel="noopener" download>CSV</a></div>
-          </div>
-        </div>
-      </article>
+    <article class="work" id="v1-gmail">
+      <div class="media vertical">
+        <video controls playsinline preload="none" poster="works/v1-gmail/poster.jpg" src="works/v1-gmail/video.mp4"
+          aria-label="「Gmail時短ワザ3選」顔出しなしの解説ショート（25秒）"></video>
+        <img class="pposter" src="works/v1-gmail/poster.jpg" alt="" aria-hidden="true">
+        <ol class="markers"><li><button type="button" data-t="0:04"><span>0:04</span>ワザ1：Eキーでアーカイブ</button></li><li><button type="button" data-t="0:10"><span>0:10</span>ワザ2：/キーで検索へジャンプ</button></li><li><button type="button" data-t="0:16"><span>0:16</span>ワザ3：Cで作成→Ctrl+Enterで送信</button></li></ol>
+      </div>
+      <div class="body">
+        <p class="num">01<span>縦型ショート動画・25秒</span></p>
+        <h3>「Gmail時短ワザ3選」顔出しなしの解説ショート</h3>
+        <dl><div><dt>依頼</dt><dd>顔出し・ナレーションなしで、音を消して見ても分かるPC操作の解説ショートを作ってほしい</dd></div><div><dt>担当</dt><dd>構成・台本・画面再現デザイン・アニメーション・BGM/効果音制作・編集</dd></div><div><dt>ツール</dt><dd>Python（Pillow／NumPy）／FFmpeg</dd></div><div><dt>期間</dt><dd>約3日</dd></div></dl>
+        <ul class="points"><li>メール画面は汎用デザインでコードから1コマずつ描画（実在ロゴ・商標デザインは不使用）</li><li>押すキーが光る・カーソルが動く・一覧が変わる流れで、0.7〜1.5秒ごとに画面が動き続ける構成</li><li>冒頭1.5秒でフック、各ワザに見出し・下部字幕、最後に「保存して試してね」で保存を促す</li></ul>
+        <div class="links"></div>
+      </div>
+    </article>
+    <article class="work" id="v2-kaji">
+      <div class="media vertical">
+        <video controls playsinline preload="none" poster="works/v2-kaji/poster.jpg" src="works/v2-kaji/video.mp4"
+          aria-label="家事代行「ととのえ家事」のサービス紹介ショート（27秒）"></video>
+        <img class="pposter" src="works/v2-kaji/poster.jpg" alt="" aria-hidden="true">
+        <ol class="markers"><li><button type="button" data-t="0:07"><span>0:07</span>料金をカウントアップで表示</button></li><li><button type="button" data-t="0:17"><span>0:17</span>利用の流れ3ステップ</button></li><li><button type="button" data-t="0:22"><span>0:22</span>店名と初回お試しプラン</button></li></ol>
+      </div>
+      <div class="body">
+        <p class="num">02<span>縦型ショート動画（モーショングラフィックス）・27秒</span></p>
+        <h3>家事代行「ととのえ家事」のサービス紹介ショート</h3>
+        <dl><div><dt>依頼</dt><dd>サービス内容と料金、申し込みの流れが30秒以内で伝わるSNS用の紹介動画がほしい</dd></div><div><dt>担当</dt><dd>構成・コピー・イラスト・モーショングラフィックス・BGM/効果音制作・編集</dd></div><div><dt>ツール</dt><dd>Python（Pillow／NumPy）／FFmpeg</dd></div><div><dt>期間</dt><dd>約3日</dd></div></dl>
+        <ul class="points"><li>ベージュ×テラコッタの配色で、家・洗濯物・鍋などのフラットイラストをすべてコードで描画</li><li>料金（税込）をカウントアップで見せ、スポット8,800円／隔週7,700円／毎週7,150円を棒グラフで比較</li><li>特典や比較の条件（はじめての方1世帯1回かぎり／各プラン2時間・スポットとの比較 など）を数字のすぐ下に表示し、景品表示法に配慮</li></ul>
+        <div class="links"></div>
+      </div>
+    </article>
+    <article class="work" id="v3-op">
+      <div class="media wide">
+        <video controls playsinline preload="none" poster="works/v3-op/poster.jpg" src="works/v3-op/video.mp4"
+          aria-label="株式会社ミライノートのブランディングOP（14秒）"></video>
+        <img class="pposter" src="works/v3-op/poster.jpg" alt="" aria-hidden="true">
+        <ol class="markers"><li><button type="button" data-t="0:02"><span>0:02</span>白フチの枠が全面へ広がる「IMAGINATION」</button></li><li><button type="button" data-t="0:05"><span>0:05</span>ひし形の縞が弾ける「QUESTION→ANSWER」</button></li><li><button type="button" data-t="0:12"><span>0:12</span>社名「MIRAI NOTE,INC」で締め</button></li></ol>
+      </div>
+      <div class="body">
+        <p class="num">03<span>オープニング動画（横型）・14秒</span></p>
+        <h3>株式会社ミライノートのブランディングOP</h3>
+        <dl><div><dt>依頼</dt><dd>会社紹介動画やYouTubeの冒頭に使う、白黒でかっこいい英字のオープニングを作ってほしい</dd></div><div><dt>担当</dt><dd>構成・コピー（英字）・モーションデザイン・グラフィック・BGM制作</dd></div><div><dt>ツール</dt><dd>HTML／CSS／JavaScript（ヘッドレスChromeで1コマずつ描画）／Python（PIL・numpy）／FFmpeg</dd></div><div><dt>期間</dt><dd>約2日</dd></div></dl>
+        <ul class="points"><li>約14秒・17カットを117.5BPMの拍に合わせて切り替え、文字の動きと音のヒットを揃えた</li><li>写真を使わず、罫線・ドット方眼・紙の束など「ノート」を連想させる白黒グラフィック8枚をコードで描画</li><li>IDEA→FUTURE→…→Write the Future と英語の言葉を1本の流れで読めるように構成し、最後に社名で締める</li></ul>
+        <div class="links"></div>
+      </div>
+    </article>
+    <article class="work" id="web-hp">
+      <div class="media shot">
+        <a href="works/web-hp/index.html" target="_blank" rel="noopener">
+          <img src="works/web-hp/thumb.jpg" alt="税理士事務所「みどり会計事務所」のホームページ" loading="lazy"></a>
+      </div>
+      <div class="body">
+        <p class="num">04<span>ホームページ</span></p>
+        <h3>税理士事務所「みどり会計事務所」のホームページ</h3>
+        <dl><div><dt>依頼</dt><dd>個人事業主や小さな会社の方に「相談しやすそう」と思ってもらえる、落ち着いた事務所サイトを作りたい</dd></div><div><dt>担当</dt><dd>構成・コピー・デザイン・イラスト（SVG）・コーディング</dd></div><div><dt>ツール</dt><dd>HTML／CSS／JavaScript／SVG／Playwright</dd></div><div><dt>期間</dt><dd>約5日</dd></div></dl>
+        <ul class="points"><li>スマホでは画面下に「電話する」「無料相談を予約」を常に表示。入力のじゃまにならないよう、お問い合わせ欄では自動で隠れる</li><li>料金表は帳簿の罫線をモチーフにし、7項目すべて税込で表示。年額の計算例（記帳代行＋確定申告＝187,000円）も添えて、総額をイメージしやすく</li><li>事務所の雰囲気が伝わるよう写真を7点配置（CC0素材・長辺1024px以下に最適化して合計約410KB）。アイコン5点と簡易地図はSVGで作成</li></ul>
+        <div class="links"><a class="btn primary" href="works/web-hp/index.html" target="_blank" rel="noopener">サイトを開く</a><a class="btn" href="works/web-hp/mobile.jpg" target="_blank" rel="noopener">スマホ画面を見る</a></div>
+      </div>
+    </article>
+    <article class="work" id="web-lp">
+      <div class="media shot">
+        <a href="works/web-lp/index.html" target="_blank" rel="noopener">
+          <img src="works/web-lp/thumb.jpg" alt="家事代行「ととのえ家事」のLP" loading="lazy"></a>
+      </div>
+      <div class="body">
+        <p class="num">05<span>ランディングページ</span></p>
+        <h3>家事代行「ととのえ家事」のLP</h3>
+        <dl><div><dt>依頼</dt><dd>共働きの30〜40代向けに、初回お試しプランの申込みを増やすLPを作ってほしい</dd></div><div><dt>担当</dt><dd>構成・コピー・デザイン・イラスト（SVG）・コーディング</dd></div><div><dt>ツール</dt><dd>HTML／CSS／JavaScript／SVG／Playwright</dd></div><div><dt>期間</dt><dd>約5日</dd></div></dl>
+        <ul class="points"><li>ファーストビューにチケット型のカードを置き、料金（2時間 5,500円・税込）・特典・申込ボタンを1か所に集約。特典の対象条件はすぐ下に同じカードの中で明記</li><li>キャンセル規定（2日前18時まで無料／前日50%／当日100%）を隠さず表で掲載し、金額の例も添えた</li><li>申込フォームは9項目の入力チェックつき（カタカナ・電話番号の桁数・3日後以降の日付・同意など）。送信ボタンに「デモのため送信されません」と表示し、外部には一切送信せず完了画面で入力内容を確認できる</li></ul>
+        <div class="links"><a class="btn primary" href="works/web-lp/index.html" target="_blank" rel="noopener">LPを開く</a><a class="btn" href="works/web-lp/mobile.jpg" target="_blank" rel="noopener">スマホ画面を見る</a></div>
+      </div>
+    </article>
+    <article class="work" id="graphic">
+      <div class="media shot">
+        <a href="works/graphic/index.html" target="_blank" rel="noopener">
+          <img src="works/graphic/thumb.jpg" alt="家事代行「ととのえ家事」初回お試しキャンペーンのバナーとカルーセル投稿" loading="lazy"></a>
+      </div>
+      <div class="body">
+        <p class="num">06<span>バナー・インスタ投稿</span></p>
+        <h3>家事代行「ととのえ家事」初回お試しキャンペーンのバナーとカルーセル投稿</h3>
+        <dl><div><dt>依頼</dt><dd>初回お試しキャンペーンの広告バナーと、インスタに載せるカルーセル投稿を一式つくってほしい</dd></div><div><dt>担当</dt><dd>構成・コピー・イラスト・デザイン・書き出し</dd></div><div><dt>ツール</dt><dd>HTML／CSS／SVG／Playwright／Python</dd></div><div><dt>期間</dt><dd>約3日</dd></div></dl>
+        <ul class="points"><li>バナー2サイズ（1200×628・1080×1080）とカルーセル5枚（1080×1350）を、同じ色・同じイラストで統一</li><li>カルーセルは「興味→悩み→解決→料金と条件→申込方法」の5枚で、1枚ずつ読み進められる流れに</li><li>キャンペーン条件は料金のすぐ下に4か所とも同じ文で記載し、書き出し時にプログラムで一致を確認</li></ul>
+        <div class="links"><a class="btn primary" href="works/graphic/index.html" target="_blank" rel="noopener">全点を見る</a><a class="btn" href="works/graphic/banner_1200x628.png" target="_blank" rel="noopener">横長バナー（PNG）</a></div>
+      </div>
+    </article>
+    <article class="work" id="doc">
+      <div class="media shot">
+        <a href="works/doc/index.html" target="_blank" rel="noopener">
+          <img src="works/doc/thumb.jpg" alt="家事代行「ととのえ家事」法人向け福利厚生プランの提案資料" loading="lazy"></a>
+      </div>
+      <div class="body">
+        <p class="num">07<span>提案資料（PowerPoint・PDF）</span></p>
+        <h3>家事代行「ととのえ家事」法人向け福利厚生プランの提案資料</h3>
+        <dl><div><dt>依頼</dt><dd>法人向けの福利厚生プランを、人事担当者に説明できる提案資料にまとめてほしい</dd></div><div><dt>担当</dt><dd>構成・文章・デザイン・図解</dd></div><div><dt>ツール</dt><dd>PowerPoint／python-pptx／Python</dd></div><div><dt>期間</dt><dd>約4日</dd></div></dl>
+        <ul class="points"><li>表紙・課題・提案概要・料金・導入の流れ・効果の測り方・FAQ・お問い合わせの全9ページ構成</li><li>根拠を示せない統計の数字は使わず、効果は「導入前・3か月後・6か月後の同じ設問アンケート」で測る提案に</li><li>料金は3プランをすべて税込で比較表示。税務の扱いなど会社ごとに変わることは言い切らない書き方に</li></ul>
+        <div class="links"><a class="btn primary" href="works/doc/index.html" target="_blank" rel="noopener">資料をめくって見る</a><a class="btn" href="works/doc/totonoe_corporate_plan.pdf" target="_blank" rel="noopener">PDF</a><a class="btn" href="works/doc/totonoe_corporate_plan.pptx" target="_blank" rel="noopener" download>PowerPoint</a></div>
+      </div>
+    </article>
+    <article class="work" id="data">
+      <div class="media shot">
+        <a href="works/data/index.html" target="_blank" rel="noopener">
+          <img src="works/data/thumb.jpg" alt="顧客名簿300件の整理（表記ゆれ統一・重複削除・集計とグラフ）" loading="lazy"></a>
+      </div>
+      <div class="body">
+        <p class="num">08<span>データ整理（Excel・CSV）</span></p>
+        <h3>顧客名簿300件の整理（表記ゆれ統一・重複削除・集計とグラフ）</h3>
+        <dl><div><dt>依頼</dt><dd>表記がバラバラで重複もある顧客名簿を、使える形に整えて集計もしてほしい</dd></div><div><dt>担当</dt><dd>データ整理・集計・グラフ作成・作業ログ作成</dd></div><div><dt>ツール</dt><dd>Excel／Python（openpyxl）／CSV</dd></div><div><dt>期間</dt><dd>約2日</dd></div></dl>
+        <ul class="points"><li>全角半角・ハイフン有無・「東京」と「東京都」・和暦や文字の日付など、1,196か所の表記ゆれを統一</li><li>同じ氏名で電話かメールが一致する16行を重複として統合し、300行を284件に整理</li><li>補えない空欄は推測で埋めず「要確認」列に理由を記載。直した内容と件数は作業ログシートに記録</li></ul>
+        <div class="links"><a class="btn primary" href="works/data/index.html" target="_blank" rel="noopener">整理の内容を見る</a><a class="btn" href="works/data/customer_list_cleanup.xlsx" target="_blank" rel="noopener" download>Excel</a><a class="btn" href="works/data/customer_list_clean.csv" target="_blank" rel="noopener" download>CSV</a></div>
+      </div>
+    </article>
     </section>
 
-    <section id="price">
-      <div class="sec-head"><span class="en">DELIVERY</span><h2>納品の形と目安日数</h2></div>
-      <p class="sec-desc">料金は内容と量を伺ってからお見積もりします。1点だけでも、まとめてでも承ります。</p>
-      <table class="price">
-        <thead><tr><th scope="col">作るもの</th><th scope="col">納品する形</th><th scope="col">見本の制作日数</th><th scope="col">見本</th></tr></thead>
-        <tbody><tr><th scope="row">ショート動画</th><td data-h="納品">MP4（縦1080×1920）</td><td data-h="見本の制作日数">約3日</td><td data-h="見本"><a href="#v2-kaji">見本01</a> <a href="#v1-gmail">見本05</a></td></tr><tr><th scope="row">オープニング・紹介動画</th><td data-h="納品">MP4（横1920×1080）</td><td data-h="見本の制作日数">約2日</td><td data-h="見本"><a href="#v3-op">見本06</a></td></tr><tr><th scope="row">ホームページ</th><td data-h="納品">HTML一式（スマホ対応）</td><td data-h="見本の制作日数">約5日</td><td data-h="見本"><a href="#web-hp">見本07</a></td></tr><tr><th scope="row">LP</th><td data-h="納品">HTML一式（スマホ対応・申込フォームつき）</td><td data-h="見本の制作日数">約5日</td><td data-h="見本"><a href="#web-lp">見本03</a></td></tr><tr><th scope="row">バナー・SNS投稿</th><td data-h="納品">PNG・JPG（サイズ違いをセットで）</td><td data-h="見本の制作日数">約3日</td><td data-h="見本"><a href="#graphic">見本02</a></td></tr><tr><th scope="row">提案資料</th><td data-h="納品">PowerPoint・PDF</td><td data-h="見本の制作日数">約4日</td><td data-h="見本"><a href="#doc">見本04</a></td></tr><tr><th scope="row">データ整理</th><td data-h="納品">Excel・CSV（作業ログつき）</td><td data-h="見本の制作日数">約2日</td><td data-h="見本"><a href="#data">見本08</a></td></tr></tbody>
-      </table>
-      <p class="price-note">日数は、このページの見本を作ったときの目安です。内容や量によって変わります。</p>
+    <section id="service">
+      <div class="sec-head"><span class="en">SERVICE</span><h2>できること</h2></div>
+      <p class="sec-desc">1点だけでも、まとめてでも。料金は内容を伺ってお見積もりします。</p>
+      <div class="svc">
+        <div><b>SHORT VIDEO</b><h3>ショート動画</h3><p>Instagram・TikTok・YouTubeショート向け。台本・画面デザイン・字幕・BGM・投稿文まで。音を消しても伝わる作りに。</p></div>
+        <div><b>MOVIE</b><h3>オープニング・紹介動画</h3><p>会社・サービスの紹介動画、YouTubeのオープニング。文字の動きで見せるモーショングラフィックス。</p></div>
+        <div><b>WEB</b><h3>ホームページ・LP</h3><p>構成・文章・デザイン・コーディング。スマホでの見やすさと、問い合わせまでの近さを優先します。</p></div>
+        <div><b>GRAPHIC</b><h3>バナー・SNS画像</h3><p>広告バナー、カルーセル投稿。サイズ違いも色と書体をそろえてセットで。</p></div>
+        <div><b>DOCUMENT</b><h3>提案資料・PowerPoint</h3><p>営業資料、会社案内、提案書。PowerPointとPDFで納品します。</p></div>
+        <div><b>DATA</b><h3>データ整理・入力</h3><p>名簿やリストの表記統一、重複チェック、集計とグラフ。Excel・CSVで納品。</p></div>
+      </div>
       <dl class="terms">
         <div><dt>修正</dt><dd>2回まで無料</dd></div>
-        <div><dt>お見積もり</dt><dd>無料・相談だけでも大丈夫です</dd></div>
-        <div><dt>まとめて依頼</dt><dd>色・言葉・料金表記をそろえます</dd></div>
+        <div><dt>納品形式</dt><dd>動画：MP4　サイト：HTML一式<br>画像：PNG・JPG　資料：PPTX・PDF<br>データ：Excel・CSV</dd></div>
+        <div><dt>見積もり</dt><dd>作業の前に金額をお伝えします</dd></div>
       </dl>
     </section>
 
@@ -461,7 +350,7 @@ footer{padding:80px 0 40px;font-family:var(--en);font-size:12px;color:var(--sub)
     </section>
   </div>
 </main>
-<footer><div class="wrap"><p style="font-family:inherit;letter-spacing:0;margin-bottom:10px">掲載作品はすべて架空の店・会社を題材にした見本です。</p>© PORTFOLIO — VIDEO × WEB × DOCUMENT</div></footer>
+<footer><div class="wrap">© PORTFOLIO — VIDEO × WEB × AI</div></footer>
 
 <script>
 // 見どころの時刻ボタンで、その位置から再生
