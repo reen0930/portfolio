@@ -326,3 +326,5 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--terra);b
 .reveal.is-in{opacity:1;transform:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
 .ticket-gift,.sec-title,.tl-card h3,.safe h3,.faq-list summary,.empathy-list li,.sec-sub,.safe p,.steps p{word-break:auto-phrase}
+
+.f-note{font-size:11px;opacity:.75;width:100%}
