@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ととのえ家事 法人向け福利厚生プラン 提案資料</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FBF5EC;--beige:#F1E4D1;--sand:#E4CDAE;--terra:#C4623F;--terra-d:#A44D2E;--brown:#3F2E25;--brown-l:#7A6355}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Sans JP","Yu Gothic",sans-serif;background:var(--cream);color:var(--brown);line-height:1.7}
+.wrap{max-width:1120px;margin:0 auto;padding:40px 20px 72px}
+.k{color:var(--terra-d);font-weight:700;letter-spacing:.12em;font-size:13px}
+h1{font-size:clamp(21px,3.2vw,32px);line-height:1.4;margin-top:6px}
+.lead{margin-top:10px;color:var(--brown-l);font-size:15px}
+.dl{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.dl a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:14px;padding:10px 18px;border-radius:999px;border:2px solid var(--brown);color:var(--brown);background:#fff}
+.dl a.primary{background:var(--brown);color:#fff}
+.viewer{margin-top:28px;background:#fff;border-radius:16px;padding:14px;box-shadow:0 3px 0 var(--sand)}
+.stage{position:relative;aspect-ratio:16/9;background:var(--beige);border-radius:8px;overflow:hidden}
+.stage img{width:100%;height:100%;object-fit:contain;display:block}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:12px}
+.nav button{font:inherit;font-weight:700;font-size:15px;border:none;border-radius:999px;background:var(--terra);color:#fff;padding:10px 22px;cursor:pointer;min-width:110px}
+.nav button:disabled{background:var(--sand);cursor:default}
+.count{font-weight:700;font-size:15px;text-align:center}
+.count small{display:block;font-weight:500;font-size:12px;color:var(--brown-l)}
+.thumbs{display:grid;grid-template-columns:repeat(9,1fr);gap:8px;margin-top:14px}
+.thumbs button{border:3px solid transparent;border-radius:6px;padding:0;background:none;cursor:pointer;overflow:hidden;line-height:0}
+.thumbs button[aria-current="true"]{border-color:var(--terra)}
+.thumbs img{width:100%;height:auto}
+.hint{font-size:12px;color:var(--brown-l);margin-top:8px;text-align:center}
+.notes{margin-top:32px;background:var(--beige);border-radius:14px;padding:20px 24px}
+.notes h2{font-size:17px}
+.notes ul{padding-left:1.2em;margin-top:8px;font-size:14px}
+.notes li{margin-top:5px}
+@media (max-width:760px){
+  .thumbs{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:28%;overflow-x:auto;padding-bottom:6px}
+  .nav button{min-width:0;padding:9px 16px;font-size:14px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="k">DOCUMENT ／ PROPOSAL</p>
+  <h1>家事代行「ととのえ家事」<br>法人向け福利厚生プランの提案資料（全9ページ）</h1>
+  <p class="lead">PowerPointで作成し、PDFでもお渡しできる形にしています。左右のボタン・矢印キー・スワイプでページをめくれます。</p>
+  <div class="dl">
+    <a class="primary" href="totonoe_corporate_plan.pdf" target="_blank" rel="noopener">PDFを開く</a>
+    <a href="totonoe_corporate_plan.pptx" download>PowerPoint（.pptx）をダウンロード</a>
+  </div>
+
+  <div class="viewer">
+    <div class="stage" id="stage"><img id="page" src="pages/page_01.png" alt="1ページ目：表紙" width="1920" height="1080"></div>
+    <div class="nav">
+      <button type="button" id="prev">← 前へ</button>
+      <p class="count"><span id="num">1 / 9</span><small id="cap">表紙</small></p>
+      <button type="button" id="next">次へ →</button>
+    </div>
+    <div class="thumbs" id="thumbs"></div>
+    <p class="hint">サムネイルを押すと、そのページへ移動します</p>
+  </div>
+
+  <div class="notes">
+    <h2>制作メモ</h2>
+    <ul>
+      <li>構成：表紙 → 課題 → 提案概要 → 家事の内容 → プランと料金 → 導入の流れ → 効果の測り方 → よくある質問 → お問い合わせ。</li>
+      <li>根拠を示せない統計の数字は使わず、「導入前と3か月後・6か月後に同じ設問のアンケートで測る」進め方を提案しています。</li>
+      <li>料金はすべて税込で表示。税務の扱いのように会社によって変わることは言い切らず、専門家への確認をすすめる書き方にしています。</li>
+      <li>python-pptxで組み立て、PowerPoint本体でPDF・画像に変換しているため、pptxとPDFの見た目が一致します。</li>
+    </ul>
+  </div>
+</div>
+<script>
+const caps=["表紙","背景と課題","ご提案の概要","ご利用いただける家事","プラン内容と料金","導入の流れ","導入効果の測り方","よくある質問","お問い合わせ"];
+const N=caps.length;let cur=0;
+const img=document.getElementById('page'),num=document.getElementById('num'),cap=document.getElementById('cap'),
+      prev=document.getElementById('prev'),next=document.getElementById('next'),th=document.getElementById('thumbs');
+const src=i=>`pages/page_${String(i+1).padStart(2,'0')}.png`;
+caps.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label',`${i+1}ページ目：${c}`);
+  b.innerHTML=`<img src="${src(i)}" alt="" loading="lazy" width="192" height="108">`;b.onclick=()=>go(i);th.appendChild(b);});
+function go(i){cur=Math.max(0,Math.min(N-1,i));img.src=src(cur);img.alt=`${cur+1}ページ目：${caps[cur]}`;
+  num.textContent=`${cur+1} / ${N}`;cap.textContent=caps[cur];prev.disabled=cur===0;next.disabled=cur===N-1;
+  [...th.children].forEach((b,j)=>b.setAttribute('aria-current',j===cur));
+  if(cur<N-1){new Image().src=src(cur+1);}}
+prev.onclick=()=>go(cur-1);next.onclick=()=>go(cur+1);
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1);});
+let sx=null;const st=document.getElementById('stage');
+st.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});
+st.addEventListener('touchend',e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>40)go(cur+(d<0?1:-1));sx=null;});
+go(0);
+</script>
+</body>
+</html>

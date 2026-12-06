@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>顧客名簿の整理（Excel・CSV）｜表記ゆれ統一・重複削除・集計</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#FBF5EC;--beige:#F1E4D1;--sand:#E4CDAE;--terra:#C4623F;--terra-d:#A44D2E;--brown:#3F2E25;--brown-l:#7A6355;--sage:#82987A;--dirty:#F8D9CC;--flag:#FFF2CC}
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{font-family:"Noto Sans JP","Yu Gothic",sans-serif;background:var(--cream);color:var(--brown);line-height:1.7}
+.wrap{max-width:1120px;margin:0 auto;padding:40px 20px 72px}
+.k{color:var(--terra-d);font-weight:700;letter-spacing:.12em;font-size:13px}
+h1{font-size:clamp(21px,3.2vw,32px);line-height:1.4;margin-top:6px}
+.lead{margin-top:10px;color:var(--brown-l);font-size:15px}
+.dl{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.dl a{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:14px;padding:10px 18px;border-radius:999px;border:2px solid var(--brown);color:var(--brown);background:#fff}
+.dl a.primary{background:var(--brown);color:#fff}
+.dl small{font-weight:500;opacity:.8}
+.nums{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+.nums div{background:#fff;border-radius:12px;padding:12px 16px;border:2px solid var(--sand)}
+.nums p{font-size:12px;color:var(--brown-l)} .nums strong{font-size:28px;color:var(--terra-d)} .nums span{font-weight:700;margin-left:3px}
+section{margin-top:40px}
+h2{font-size:20px;border-bottom:2px solid var(--sand);padding-bottom:6px}
+h2 small{font-size:13px;color:var(--brown-l);font-weight:500;margin-left:10px}
+figure{margin-top:14px;background:#fff;border-radius:12px;padding:10px;box-shadow:0 2px 0 var(--sand);overflow-x:auto}
+figure img{display:block;width:100%;height:auto;min-width:720px}
+.sheets{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:14px}
+.sheets div{background:var(--beige);border-radius:10px;padding:12px 14px;font-size:13px}
+.sheets b{display:block;font-size:15px;color:var(--terra-d)}
+.tbl{overflow-x:auto;margin-top:14px;background:#fff;border-radius:12px;box-shadow:0 2px 0 var(--sand)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{background:var(--brown);color:#fff;text-align:left;padding:8px 10px;white-space:nowrap}
+td{padding:8px 10px;border-bottom:1px solid #EDE2D3;vertical-align:top}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.ex{font-size:12.5px;color:var(--brown-l)} td.ex span{background:var(--cream);border-radius:4px;padding:1px 6px;white-space:pre} td.ex b{color:var(--terra);margin:0 6px}
+td:first-child{white-space:nowrap;font-weight:700}
+.two{display:grid;grid-template-columns:300px 1fr;gap:16px;align-items:start}
+.note{font-size:13px;color:var(--brown-l);margin-top:10px}
+@media (max-width:760px){
+  .nums{grid-template-columns:repeat(2,1fr)} .sheets{grid-template-columns:1fr 1fr} .two{grid-template-columns:1fr}
+  td.ex span{white-space:normal}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="k">DATA ／ EXCEL &amp; CSV</p>
+  <h1>顧客名簿300件の整理<br>表記ゆれの統一・重複の削除・集計とグラフ</h1>
+  <p class="lead">家事代行サービスの架空の顧客名簿です。わざと表記ゆれ・重複・空欄を混ぜた「整理前」を、そのまま使える「整理後」に整え、何をどう直したかを作業ログに残しました。</p>
+  <div class="dl">
+    <a class="primary" href="customer_list_cleanup.xlsx" download>Excel をダウンロード <small>（4シート）</small></a>
+    <a href="customer_list_clean.csv" download>整理後 CSV をダウンロード <small>（UTF-8 BOM付き）</small></a>
+  </div>
+  <div class="nums">
+    <div><p>整理前の行数</p><strong>300</strong><span>行</span></div>
+    <div><p>直したセル</p><strong>1,196</strong><span>か所</span></div>
+    <div><p>重複を統合</p><strong>16</strong><span>行</span></div>
+    <div><p>整理後の件数</p><strong>284</strong><span>件</span></div>
+  </div>
+
+  <section>
+    <h2>整理前 → 整理後<small>一部を抜粋</small></h2>
+    <figure><img src="before_after.png" alt="整理前の名簿（表記ゆれのセルに色）と、整理後の名簿の比較" width="1600" loading="lazy"></figure>
+  </section>
+
+  <section>
+    <h2>Excel のシート構成</h2>
+    <div class="sheets">
+      <div><b>整理前</b>受け取ったままの300行。直したセルに色をつけています。</div>
+      <div><b>整理後</b>284件。顧客IDを振り直し、補えない空欄は「要確認」列に。</div>
+      <div><b>作業ログ</b>直した内容・件数・例を24項目で記録。</div>
+      <div><b>集計</b>都道府県別・月別。数式で整理後を参照し、グラフも連動。</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>作業ログ<small>何をどう直したか</small></h2>
+    <div class="tbl"><table><tr><th>対象</th><th>直した内容</th><th>件数</th><th>例</th></tr><tr><td>氏名</td><td>前後の空白を削除、姓名の間を全角スペース1つにそろえる</td><td class='n'>115</td><td class='ex'><span>松本  智子</span><b>→</b><span>松本　智子</span></td></tr><tr><td>氏名</td><td>姓と名の間にスペースがない → 名字の一覧で区切って全角スペースを入れる</td><td class='n'>43</td><td class='ex'><span>小林舞</span><b>→</b><span>小林　舞</span></td></tr><tr><td>ふりがな</td><td>半角カタカナ → ひらがなに変換</td><td class='n'>49</td><td class='ex'><span>ｺﾊﾞﾔｼ ﾏｲ</span><b>→</b><span>こばやし　まい</span></td></tr><tr><td>ふりがな</td><td>カタカナ → ひらがなに統一</td><td class='n'>71</td><td class='ex'><span>カトウ　リナ</span><b>→</b><span>かとう　りな</span></td></tr><tr><td>ふりがな</td><td>姓名の間を全角スペースにそろえる</td><td class='n'>41</td><td class='ex'><span>すずき さおり</span><b>→</b><span>すずき　さおり</span></td></tr><tr><td>電話</td><td>ハイフンなし → 000-0000-0000 の形にそろえる</td><td class='n'>50</td><td class='ex'><span>00041585706</span><b>→</b><span>000-4158-5706</span></td></tr><tr><td>電話</td><td>スペース区切り → ハイフン区切りにそろえる</td><td class='n'>30</td><td class='ex'><span>000 3818 7385</span><b>→</b><span>000-3818-7385</span></td></tr><tr><td>電話</td><td>全角数字・全角ハイフン → 半角に変換</td><td class='n'>41</td><td class='ex'><span>０００－６６３１－２７４８</span><b>→</b><span>000-6631-2748</span></td></tr><tr><td>電話</td><td>数値として保存され先頭の0が消えた番号 → 11桁に0を補ってハイフン付きに</td><td class='n'>31</td><td class='ex'><span>92179930</span><b>→</b><span>000-9217-9930</span></td></tr><tr><td>メール</td><td>大文字 → 小文字に統一</td><td class='n'>30</td><td class='ex'><span>Shota.kobayashi51@example.com</span><b>→</b><span>shota.kobayashi51@example.com</span></td></tr><tr><td>メール</td><td>全角の英数字・「＠」→ 半角に変換</td><td class='n'>58</td><td class='ex'><span>chihiro.yamazaki74＠example.com</span><b>→</b><span>chihiro.yamazaki74@example.com</span></td></tr><tr><td>メール</td><td>末尾の空白を削除</td><td class='n'>29</td><td class='ex'><span>megumi.sato45@example.com </span><b>→</b><span>megumi.sato45@example.com</span></td></tr><tr><td>都道府県</td><td>「東京」「大阪」など → 「東京都」「大阪府」の正式名にそろえる</td><td class='n'>89</td><td class='ex'><span>埼玉</span><b>→</b><span>埼玉県</span></td></tr><tr><td>都道府県</td><td>空欄 → 住所（市）から都道府県を補完</td><td class='n'>30</td><td class='ex'><span>（空欄）</span><b>→</b><span>千葉県</span></td></tr><tr><td>都道府県</td><td>末尾の空白を削除</td><td class='n'>22</td><td class='ex'><span>大阪府 </span><b>→</b><span>大阪府</span></td></tr><tr><td>住所</td><td>住所の先頭に入っていた都道府県を取り除き、市までにそろえる</td><td class='n'>61</td><td class='ex'><span>埼玉県さいたま市</span><b>→</b><span>さいたま市</span></td></tr><tr><td>住所</td><td>末尾の空白を削除</td><td class='n'>19</td><td class='ex'><span>千葉市 </span><b>→</b><span>千葉市</span></td></tr><tr><td>登録日</td><td>文字列で入っていた日付（2026/03/05・2026-3-5・2026年3月5日 など）→ 日付データに統一（並べ替え・集計ができる形に）</td><td class='n'>209</td><td class='ex'><span>2025-12-7</span><b>→</b><span>2025/12/07</span></td></tr><tr><td>登録日</td><td>8桁の数字（20260305 など）→ 日付に変換</td><td class='n'>17</td><td class='ex'><span>20260901</span><b>→</b><span>2026/09/01</span></td></tr><tr><td>登録日</td><td>和暦（R8.3.5 など）→ 西暦の日付に変換</td><td class='n'>21</td><td class='ex'><span>R8.7.12</span><b>→</b><span>2026/07/12</span></td></tr><tr><td>利用回数</td><td>「3回」「３」「 3 」などの文字 → 数値に統一</td><td class='n'>140</td><td class='ex'><span>１１</span><b>→</b><span>11</span></td></tr><tr><td>重複</td><td>同じ氏名で電話かメールが一致する行を1件にまとめる（登録日は古い方、利用回数は大きい方を採用）</td><td class='n'>16</td><td class='ex'><span>No.1・No.170</span><b>→</b><span>1件に統合</span></td></tr><tr><td>重複</td><td>重複行で片方だけ空欄だった項目を、もう一方の値で補完</td><td class='n'>1</td><td class='ex'><span>No.245 kana</span><b>→</b><span>みうら　ゆか</span></td></tr><tr><td>空欄</td><td>元データにも無く補えない空欄は推測で埋めず、「要確認」列に理由を記載</td><td class='n'>38</td><td class='ex'><span>石川　明美</span><b>→</b><span>メールなし</span></td></tr></table></div>
+    <p class="note">件数は該当したセルの数（重複は統合した行の数）。同じ手順をプログラムで再実行できるので、名簿が更新されても同じルールで整えられます。</p>
+  </section>
+
+  <section>
+    <h2>集計とグラフ<small>整理後 284件から</small></h2>
+    <div class="two">
+      <div class="tbl"><table><tr><th>都道府県</th><th>顧客数</th><th>平均利用回数</th></tr><tr><td>大阪府</td><td class='n'>57</td><td class='n'>5.5</td></tr><tr><td>神奈川県</td><td class='n'>56</td><td class='n'>5.5</td></tr><tr><td>東京都</td><td class='n'>52</td><td class='n'>5.7</td></tr><tr><td>埼玉県</td><td class='n'>31</td><td class='n'>5.8</td></tr><tr><td>愛知県</td><td class='n'>24</td><td class='n'>6.1</td></tr><tr><td>福岡県</td><td class='n'>18</td><td class='n'>6.5</td></tr><tr><td>千葉県</td><td class='n'>18</td><td class='n'>6.2</td></tr><tr><td>兵庫県</td><td class='n'>13</td><td class='n'>4.7</td></tr><tr><td>宮城県</td><td class='n'>9</td><td class='n'>5.8</td></tr><tr><td>京都府</td><td class='n'>6</td><td class='n'>2.3</td></tr></table></div>
+      <figure style="margin-top:14px"><img src="charts.png" alt="都道府県別の顧客数と、月別の新規登録数のグラフ" loading="lazy"></figure>
+    </div>
+  </section>
+  <p class="note">※人物・電話番号・メールアドレスはすべて架空です（電話は000から始まるダミー、メールは example.com）。</p>
+</div>
+</body>
+</html>

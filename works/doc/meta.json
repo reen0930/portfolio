@@ -1,0 +1,21 @@
+{
+  "id": "doc",
+  "kind": "提案資料（PowerPoint・PDF）",
+  "title": "家事代行「ととのえ家事」法人向け福利厚生プランの提案資料",
+  "request": "法人向けの福利厚生プランを、人事担当者に説明できる提案資料にまとめてほしい",
+  "role": "構成・文章・デザイン・図解",
+  "tools": "PowerPoint／python-pptx／Python",
+  "period": "約4日",
+  "points": [
+    "表紙・課題・提案概要・料金・導入の流れ・効果の測り方・FAQ・お問い合わせの全9ページ構成",
+    "根拠を示せない統計の数字は使わず、効果は「導入前・3か月後・6か月後の同じ設問アンケート」で測る提案に",
+    "料金は3プランをすべて税込で比較表示。税務の扱いなど会社ごとに変わることは言い切らない書き方に",
+    "pptxとPDFの両方で納品。PowerPoint本体で変換しているため、どちらで開いても見た目が同じ"
+  ],
+  "thumb": "thumb.jpg",
+  "links": [
+    {"label": "資料をめくって見る", "href": "index.html"},
+    {"label": "PDF", "href": "totonoe_corporate_plan.pdf"},
+    {"label": "PowerPoint", "href": "totonoe_corporate_plan.pptx"}
+  ]
+}
