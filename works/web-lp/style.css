@@ -10,7 +10,8 @@
   --mustard:#e9b25a;
   --sage:#9aab92;
   --line:#e2d2bd;
-  --round:"Zen Maru Gothic","Yu Gothic",sans-serif;
+  --round:"Shippori Mincho","Yu Mincho","YuMincho",serif;
+  --latin:"Cormorant Garamond",serif;
   --sans:"Noto Sans JP","Yu Gothic","YuGothic",sans-serif;
 }
 *,*::before,*::after{box-sizing:border-box}
