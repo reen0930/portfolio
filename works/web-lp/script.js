@@ -1,8 +1,32 @@
 (function () {
   'use strict';
 
+  // ---- ビフォーアフター ----
+  var baStage = document.querySelector('.ba-stage');
+  if (baStage) {
+    var baRange = baStage.querySelector('input'), touched = false;
+    var setBa = function (v) { baStage.style.setProperty('--p', v + '%'); baRange.value = v; };
+    baRange.addEventListener('input', function () { touched = true; setBa(baRange.value); });
+    baRange.addEventListener('pointerdown', function () { touched = true; });
+    // 最初に一度だけ自分で動いて、動かせることを見せる
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      var t0 = null, keys = [[0, 92], [900, 92], [2500, 15], [3100, 15], [4300, 55]];
+      var tick = function (t) {
+        if (touched) return;
+        if (t0 === null) t0 = t;
+        var e = t - t0, i = 1;
+        while (i < keys.length - 1 && e > keys[i][0]) i++;
+        var a = keys[i - 1], b = keys[i], k = Math.min(1, Math.max(0, (e - a[0]) / (b[0] - a[0])));
+        k = k < .5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
+        setBa(a[1] + (b[1] - a[1]) * k);
+        if (e < keys[keys.length - 1][0]) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    }
+  }
+
   // ---- ふわっと表示 ----
-  var revealTargets = document.querySelectorAll('.sec-title, .empathy-list li, .tl-card, .steps li, .price-table-wrap, .safe, .cancel-table, .faq-list details');
+  var revealTargets = document.querySelectorAll('.sec-title, .empathy-list li, .tl-card, .steps li, .price-table-wrap, .safe, .staff-list li, .phone, .cancel-table, .faq-list details');
   if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (e) {
