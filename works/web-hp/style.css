@@ -278,3 +278,42 @@ form.f .note{text-align:center;font-size:12px;margin-top:16px}
  form.f label.r{grid-template-columns:1fr;padding:16px 0;gap:6px}
  .ch .ph{order:0!important}.ch h2{font-size:25px}
 }
+/* PC */
+.pcx{display:none}
+@media(min-width:801px){
+ .pcx{display:block;margin-top:clamp(26px,2.6vw,42px)}
+ .pcx .bt{display:flex;flex-wrap:wrap;gap:14px}
+ .pcx .bt a{display:flex;align-items:center;justify-content:center;min-width:clamp(176px,14vw,236px);height:58px;padding:0 22px;border-radius:40px;border:2px solid var(--c);color:var(--c);font-weight:700;font-size:15px;transition:.2s}
+ .pcx .bt a:first-child{background:var(--c);color:#fff}
+ .pcx .bt a:hover{background:#1f7a51;border-color:#1f7a51;color:#fff}
+ .pcx ul{list-style:none;padding:0;margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+ .pcx li{background:var(--pale);color:#1f7a51;border-radius:30px;padding:5px 15px;font-size:13px;font-weight:500}
+ .hero{background:linear-gradient(105deg,#f3faf6 0 40%,#fff 40.1%)}
+
+
+ .resv{max-width:1144px;margin:10px auto 0;padding:0 32px}
+ .resv .ph{aspect-ratio:16/9}
+ .resv .card{left:72px;width:340px;padding:26px 28px 30px}
+ .full{max-width:1080px;width:calc(100% - 64px);margin:0 auto 40px;aspect-ratio:2/1;border-radius:14px}
+}
+@media(min-width:801px) and (max-width:1240px){.six .lb span{font-size:11.5px;letter-spacing:-.02em;white-space:nowrap}}
+
+/* PC: 参考HPに合わせて中身は1280pxの枠に収める */
+@media(min-width:801px){
+ .six{max-width:1328px;margin:auto;padding:0 24px;gap:clamp(20px,2.4vw,34px)}
+ .six .lb{width:29%;min-height:28%;padding:12px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+ .six .lb b{margin:0;font-size:clamp(22px,2vw,28px);line-height:1}
+ .af .pic h2{margin-bottom:16px}
+ .six .lb span{margin:8px 0 0;font-size:13px}
+ .hero{height:max(520px,42vw);max-height:640px}
+ .hero .tx{left:max(5%,calc(50% - 616px));width:min(42%,540px)}
+ .hero h1{font-size:clamp(26px,3.1vw,42px)}
+ .dia{width:min(54%,700px);right:max(0px,calc(50% - 660px))}
+ .ov{max-width:1280px;margin-left:auto;margin-right:auto;min-height:320px}
+ .svc .ov{width:calc(100% - 48px)}
+ .rs{max-width:1280px;margin-left:auto;margin-right:auto;padding:0 24px}
+ .rs .x,.rs:nth-of-type(even) .x{padding:30px 48px}
+ .rs h2{font-size:clamp(38px,3.6vw,48px)}
+ .wrap>.ph.pic{max-width:1000px;margin:auto;aspect-ratio:2/1}
+}
+@media(min-width:801px) and (max-width:1240px){.six .lb span{font-size:11px}}
